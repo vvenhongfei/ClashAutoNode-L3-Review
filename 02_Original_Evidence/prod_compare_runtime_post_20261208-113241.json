@@ -1,0 +1,21 @@
+{
+    "generatedAt":  "2026-12-08T11:32:42.6282680+08:00",
+    "root":  "C:\\Users\\Administrator\\AppData\\Local\\ClashAutoNode\\runtime",
+    "baselineCsv":  "C:\\ProgramData\\ClashAutoNode-L3\\evidence\\prod_runtime_baseline_20261208-093030.csv",
+    "baselineCount":  130,
+    "currentCount":  130,
+    "unchanged":  130,
+    "changedCount":  0,
+    "removedCount":  0,
+    "addedCount":  0,
+    "changed":  [
+
+                ],
+    "removed":  [
+
+                ],
+    "added":  [
+
+              ],
+    "verdict":  "IDENTICAL"
+}

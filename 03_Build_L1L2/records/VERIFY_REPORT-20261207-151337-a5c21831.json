@@ -1,0 +1,98 @@
+{
+    "schema":  "clashautonode-verify-report/1",
+    "verifiedAt":  "2026-12-07 15:13:37",
+    "host":  "VVENHONGFEI2",
+    "psVersion":  "5.1.19041.7291",
+    "exePath":  "C:\\Users\\Administrator\\Desktop\\ClashAutoNode-Work\\15_exe_build\\build_root\\ClashAutoNode-v2.6.11.0.exe",
+    "reportDir":  "C:\\Users\\Administrator\\Desktop\\ClashAutoNode-Work\\15_exe_build\\records",
+    "expected":  {
+                     "publicVersion":  "2.6.11.0",
+                     "embeddedStamp":  "2.6.11.0-f04-5ae59e87"
+                 },
+    "artifact":  {
+                     "path":  "C:\\Users\\Administrator\\Desktop\\ClashAutoNode-Work\\15_exe_build\\build_root\\ClashAutoNode-v2.6.11.0.exe",
+                     "bytes":  505856,
+                     "sha256":  "292e42f058f0c3717d626ef2a898bd98861249caa2234e1f4a3e27a12608d219",
+                     "versionInfo":  {
+                                         "fileVersion":  "2.6.11.0",
+                                         "productVersion":  "2.6.11.0",
+                                         "embeddedStamp":  "2.6.11.0-f04-5ae59e87"
+                                     },
+                     "resourceAllResources":  [
+                                                  "ClashSpeedTest-v2.bundle.ps1"
+                                              ],
+                     "resourceCandidateCount":  1,
+                     "resourceSelected":  "ClashSpeedTest-v2.bundle.ps1",
+                     "payloadSet":  {
+                                        "fileCount":  12,
+                                        "expectedCount":  13,
+                                        "duplicates":  0,
+                                        "dirEntries":  0,
+                                        "badPath":  0,
+                                        "unknown":  [
+
+                                                    ],
+                                        "missing":  [
+                                                        "ClashSpeedTest-v2.ps1"
+                                                    ],
+                                        "strictOk":  false
+                                    },
+                     "features":  {
+                                      "New-RemedialDecisionId":  3,
+                                      "$lastSwitchDecisionId":  7,
+                                      "RelationKind":  1,
+                                      "RMY-":  5
+                                  },
+                     "forbiddenTokens":  {
+
+                                         }
+                 },
+    "layers":  {
+                   "L1":  "PASS",
+                   "L2":  "FAIL",
+                   "L3":  "NOT_STARTED"
+               },
+    "checks":  [
+                   {
+                       "name":  "artifact.exists",
+                       "status":  "PASS",
+                       "detail":  "505856 B"
+                   },
+                   {
+                       "name":  "artifact.sha256",
+                       "status":  "PASS",
+                       "detail":  "292e42f058f0c3717d626ef2a898bd98861249caa2234e1f4a3e27a12608d219"
+                   },
+                   {
+                       "name":  "publicVersion",
+                       "status":  "PASS",
+                       "detail":  "file=2.6.11.0 product=2.6.11.0"
+                   },
+                   {
+                       "name":  "bundle.resource",
+                       "status":  "PASS",
+                       "detail":  "ClashSpeedTest-v2.bundle.ps1"
+                   },
+                   {
+                       "name":  "embeddedStamp",
+                       "status":  "PASS",
+                       "detail":  "2.6.11.0-f04-5ae59e87"
+                   },
+                   {
+                       "name":  "payloadSet",
+                       "status":  "FAIL",
+                       "detail":  "duplicates=0 dirEntries=0 badPath=0 unknown= missing=ClashSpeedTest-v2.ps1"
+                   },
+                   {
+                       "name":  "f04Features",
+                       "status":  "PASS",
+                       "detail":  "{\"New-RemedialDecisionId\":3,\"$lastSwitchDecisionId\":7,\"RelationKind\":1,\"RMY-\":5}"
+                   },
+                   {
+                       "name":  "forbiddenTokens",
+                       "status":  "NOT_VERIFIED",
+                       "detail":  "payload not usable; token scan not performed"
+                   }
+               ],
+    "verdict":  "FAIL"
+}

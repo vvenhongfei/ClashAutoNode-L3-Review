@@ -1,0 +1,13 @@
+ps2exe: 1.0.18 @ C:\Users\Administrator\Desktop\ClashAutoNode-Work\14_exe_build_review\tools\ps2exe\ps2exe.psm1
+bundle: C:\Users\Administrator\Desktop\ClashAutoNode-Work\15_exe_build\build_root\.build\ClashSpeedTest-v2.bundle.ps1 (392.9 KB, 11 modules embedded)
+PS2EXE-GUI v0.5.0.34 by Ingo Karstein, reworked and GUI support by Markus Scholtes
+
+
+Reading input file C:\Users\Administrator\Desktop\ClashAutoNode-Work\15_exe_build\build_root\.build\ClashSpeedTest-v2.bundle.ps1
+Compiling file...
+
+Output file C:\Users\Administrator\Desktop\ClashAutoNode-Work\15_exe_build\build_root\ClashAutoNode-v2.6.11.0.exe.staging.exe written
+Built: ClashAutoNode-v2.6.11.0.exe
+PublicVersion: 2.6.11.0
+EmbeddedLibVersion: 2.6.11.0-f04-5ae59e87
+SHA-256 written to SHA256SUMS.txt.

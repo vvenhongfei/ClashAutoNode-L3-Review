@@ -1,0 +1,232 @@
+{
+    "generatedAt":  "2026-12-08T10:39:05.5027081+08:00",
+    "logPath":  "C:\\ProgramData\\ClashAutoNode-L3\\evidence\\gateway.log",
+    "totalLogLines":  34,
+    "sinceLine":  0,
+    "sinceTime":  "",
+    "firstTs":  "2026-12-08 09:36:53.917",
+    "lastTs":  "2026-12-08 10:32:37.543",
+    "forwardGetCount":  30,
+    "forwardBytes":  2312416,
+    "forwardMB":  2.2053,
+    "rejectCount":  1,
+    "denyCount":  1,
+    "forwardNonGetCount":  0,
+    "budgetMB":  20,
+    "warnMB":  16,
+    "warnReached":  false,
+    "hardLimitReached":  false,
+    "note":  "Gateway controller-plane bytes only. External L0/speedtest traffic is not counted; C3 speedtest is disabled.",
+    "recent":  [
+                   {
+                       "ts":  "2026-12-08 09:36:54.049",
+                       "method":  "GET",
+                       "path":  "/version",
+                       "code":  401,
+                       "bytes":  27
+                   },
+                   {
+                       "ts":  "2026-12-08 10:30:58.952",
+                       "method":  "GET",
+                       "path":  "/version",
+                       "code":  401,
+                       "bytes":  27
+                   },
+                   {
+                       "ts":  "2026-12-08 10:31:26.283",
+                       "method":  "GET",
+                       "path":  "/version",
+                       "code":  200,
+                       "bytes":  35
+                   },
+                   {
+                       "ts":  "2026-12-08 10:31:26.287",
+                       "method":  "GET",
+                       "path":  "/proxies",
+                       "code":  200,
+                       "bytes":  64937
+                   },
+                   {
+                       "ts":  "2026-12-08 10:31:26.313",
+                       "method":  "GET",
+                       "path":  "/configs",
+                       "code":  200,
+                       "bytes":  1509
+                   },
+                   {
+                       "ts":  "2026-12-08 10:31:26.334",
+                       "method":  "GET",
+                       "path":  "/rules",
+                       "code":  200,
+                       "bytes":  2165745
+                   },
+                   {
+                       "ts":  "2026-12-08 10:31:28.553",
+                       "method":  "GET",
+                       "path":  "/proxies/%F0%9F%9A%80%E8%8A%82%E7%82%B9%E9%80%89%E6%8B%A9",
+                       "code":  200,
+                       "bytes":  3339
+                   },
+                   {
+                       "ts":  "2026-12-08 10:31:31.545",
+                       "method":  "GET",
+                       "path":  "/proxies/%F0%9F%9A%80%E8%8A%82%E7%82%B9%E9%80%89%E6%8B%A9",
+                       "code":  200,
+                       "bytes":  3339
+                   },
+                   {
+                       "ts":  "2026-12-08 10:31:34.549",
+                       "method":  "GET",
+                       "path":  "/proxies/%F0%9F%9A%80%E8%8A%82%E7%82%B9%E9%80%89%E6%8B%A9",
+                       "code":  200,
+                       "bytes":  3339
+                   },
+                   {
+                       "ts":  "2026-12-08 10:31:37.549",
+                       "method":  "GET",
+                       "path":  "/proxies/%F0%9F%9A%80%E8%8A%82%E7%82%B9%E9%80%89%E6%8B%A9",
+                       "code":  200,
+                       "bytes":  3339
+                   },
+                   {
+                       "ts":  "2026-12-08 10:31:40.545",
+                       "method":  "GET",
+                       "path":  "/proxies/%F0%9F%9A%80%E8%8A%82%E7%82%B9%E9%80%89%E6%8B%A9",
+                       "code":  200,
+                       "bytes":  3339
+                   },
+                   {
+                       "ts":  "2026-12-08 10:31:43.549",
+                       "method":  "GET",
+                       "path":  "/proxies/%F0%9F%9A%80%E8%8A%82%E7%82%B9%E9%80%89%E6%8B%A9",
+                       "code":  200,
+                       "bytes":  3339
+                   },
+                   {
+                       "ts":  "2026-12-08 10:31:46.549",
+                       "method":  "GET",
+                       "path":  "/proxies/%F0%9F%9A%80%E8%8A%82%E7%82%B9%E9%80%89%E6%8B%A9",
+                       "code":  200,
+                       "bytes":  3339
+                   },
+                   {
+                       "ts":  "2026-12-08 10:31:49.544",
+                       "method":  "GET",
+                       "path":  "/proxies/%F0%9F%9A%80%E8%8A%82%E7%82%B9%E9%80%89%E6%8B%A9",
+                       "code":  200,
+                       "bytes":  3339
+                   },
+                   {
+                       "ts":  "2026-12-08 10:31:52.549",
+                       "method":  "GET",
+                       "path":  "/proxies/%F0%9F%9A%80%E8%8A%82%E7%82%B9%E9%80%89%E6%8B%A9",
+                       "code":  200,
+                       "bytes":  3339
+                   },
+                   {
+                       "ts":  "2026-12-08 10:31:55.550",
+                       "method":  "GET",
+                       "path":  "/proxies/%F0%9F%9A%80%E8%8A%82%E7%82%B9%E9%80%89%E6%8B%A9",
+                       "code":  200,
+                       "bytes":  3339
+                   },
+                   {
+                       "ts":  "2026-12-08 10:31:58.544",
+                       "method":  "GET",
+                       "path":  "/proxies/%F0%9F%9A%80%E8%8A%82%E7%82%B9%E9%80%89%E6%8B%A9",
+                       "code":  200,
+                       "bytes":  3339
+                   },
+                   {
+                       "ts":  "2026-12-08 10:32:01.549",
+                       "method":  "GET",
+                       "path":  "/proxies/%F0%9F%9A%80%E8%8A%82%E7%82%B9%E9%80%89%E6%8B%A9",
+                       "code":  200,
+                       "bytes":  3339
+                   },
+                   {
+                       "ts":  "2026-12-08 10:32:04.549",
+                       "method":  "GET",
+                       "path":  "/proxies/%F0%9F%9A%80%E8%8A%82%E7%82%B9%E9%80%89%E6%8B%A9",
+                       "code":  200,
+                       "bytes":  3339
+                   },
+                   {
+                       "ts":  "2026-12-08 10:32:07.544",
+                       "method":  "GET",
+                       "path":  "/proxies/%F0%9F%9A%80%E8%8A%82%E7%82%B9%E9%80%89%E6%8B%A9",
+                       "code":  200,
+                       "bytes":  3339
+                   },
+                   {
+                       "ts":  "2026-12-08 10:32:10.548",
+                       "method":  "GET",
+                       "path":  "/proxies/%F0%9F%9A%80%E8%8A%82%E7%82%B9%E9%80%89%E6%8B%A9",
+                       "code":  200,
+                       "bytes":  3339
+                   },
+                   {
+                       "ts":  "2026-12-08 10:32:13.549",
+                       "method":  "GET",
+                       "path":  "/proxies/%F0%9F%9A%80%E8%8A%82%E7%82%B9%E9%80%89%E6%8B%A9",
+                       "code":  200,
+                       "bytes":  3339
+                   },
+                   {
+                       "ts":  "2026-12-08 10:32:16.550",
+                       "method":  "GET",
+                       "path":  "/proxies/%F0%9F%9A%80%E8%8A%82%E7%82%B9%E9%80%89%E6%8B%A9",
+                       "code":  200,
+                       "bytes":  3339
+                   },
+                   {
+                       "ts":  "2026-12-08 10:32:19.548",
+                       "method":  "GET",
+                       "path":  "/proxies/%F0%9F%9A%80%E8%8A%82%E7%82%B9%E9%80%89%E6%8B%A9",
+                       "code":  200,
+                       "bytes":  3339
+                   },
+                   {
+                       "ts":  "2026-12-08 10:32:22.549",
+                       "method":  "GET",
+                       "path":  "/proxies/%F0%9F%9A%80%E8%8A%82%E7%82%B9%E9%80%89%E6%8B%A9",
+                       "code":  200,
+                       "bytes":  3339
+                   },
+                   {
+                       "ts":  "2026-12-08 10:32:25.549",
+                       "method":  "GET",
+                       "path":  "/proxies/%F0%9F%9A%80%E8%8A%82%E7%82%B9%E9%80%89%E6%8B%A9",
+                       "code":  200,
+                       "bytes":  3339
+                   },
+                   {
+                       "ts":  "2026-12-08 10:32:28.547",
+                       "method":  "GET",
+                       "path":  "/proxies/%F0%9F%9A%80%E8%8A%82%E7%82%B9%E9%80%89%E6%8B%A9",
+                       "code":  200,
+                       "bytes":  3339
+                   },
+                   {
+                       "ts":  "2026-12-08 10:32:31.550",
+                       "method":  "GET",
+                       "path":  "/proxies/%F0%9F%9A%80%E8%8A%82%E7%82%B9%E9%80%89%E6%8B%A9",
+                       "code":  200,
+                       "bytes":  3339
+                   },
+                   {
+                       "ts":  "2026-12-08 10:32:34.547",
+                       "method":  "GET",
+                       "path":  "/proxies/%F0%9F%9A%80%E8%8A%82%E7%82%B9%E9%80%89%E6%8B%A9",
+                       "code":  200,
+                       "bytes":  3339
+                   },
+                   {
+                       "ts":  "2026-12-08 10:32:37.543",
+                       "method":  "GET",
+                       "path":  "/proxies/%F0%9F%9A%80%E8%8A%82%E7%82%B9%E9%80%89%E6%8B%A9",
+                       "code":  200,
+                       "bytes":  3339
+                   }
+               ]
+}

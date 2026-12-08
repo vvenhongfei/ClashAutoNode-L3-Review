@@ -1,0 +1,49 @@
+﻿{
+    "generatedAt":  "2026-12-08T10:17:57.9710945+08:00",
+    "script":  "stageA3_user_prepare.ps1",
+    "currentUser":  "Administrator",
+    "isAdmin":  true,
+    "userProfile":  "C:\\Users\\Administrator",
+    "localAppData":  "C:\\Users\\Administrator\\AppData\\Local",
+    "dataDir":  "C:\\Users\\Administrator\\AppData\\Local\\ClashAutoNode-L3\\data",
+    "dataDirWritable":  true,
+    "runtimeExpected":  "C:\\Users\\Administrator\\AppData\\Local\\ClashAutoNode\\runtime\\2.6.11.0",
+    "runtimeExistsBefore":  true,
+    "prodDataPath":  "C:\\Users\\Administrator\\AppData\\Local\\ClashAutoNode",
+    "prodRuntimePath":  "C:\\Users\\Administrator\\AppData\\Local\\ClashAutoNode\\runtime",
+    "prodDataWriteAccess":  "NO_WRITE_ACE",
+    "prodRuntimeWriteAccess":  "NO_WRITE_ACE",
+    "exePath":  "C:\\ProgramData\\ClashAutoNode-L3\\bin\\ClashAutoNode-v2.6.11.0.exe",
+    "exeExists":  true,
+    "exeSize":  505856,
+    "exeSha256":  "292E42F058F0C3717D626EF2A898BD98861249CAA2234E1F4A3E27A12608D219",
+    "hashMatch":  true,
+    "runningClashProcesses":  [
+
+                              ],
+    "configPath":  "C:\\Users\\Administrator\\AppData\\Local\\ClashAutoNode-L3\\data\\config.v2.json",
+    "configExists":  true,
+    "controller":  "http://127.0.0.1:9091",
+    "autoRun":  false,
+    "saveConfig":  true,
+    "guardEnabled":  false,
+    "observeOnly":  true,
+    "autoSwitchAutoFlags":  {
+                                "StallEnabled":  false,
+                                "FailEnabled":  false,
+                                "FullRetestEnabled":  false,
+                                "LatStallEnabled":  false,
+                                "AdaptiveInterval":  false
+                            },
+    "secretState":  "EMPTY",
+    "secretDpapiDecryptOk":  false,
+    "secretLength":  0,
+    "overridesApplied":  false,
+    "warnings":  [
+                     "Secret empty: enter it in the app UI and save before the gate."
+                 ],
+    "blockers":  [
+                     "Current user \u0027Administrator\u0027 is not \u0027ClashAutoNodeL3\u0027.",
+                     "Isolated user must be standard (non-admin)."
+                 ]
+}

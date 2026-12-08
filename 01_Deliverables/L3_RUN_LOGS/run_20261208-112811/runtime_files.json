@@ -1,0 +1,67 @@
+[
+    {
+        "rel":  "2.6.11.0-f04-5ae59e87\\.stamp",
+        "size":  21,
+        "sha":  "9C39B0A96928EE23C6AE7681EAB2AD362829C4E42CAD400689A4F9582C3EB775"
+    },
+    {
+        "rel":  "2.6.11.0-f04-5ae59e87\\tool.ico",
+        "size":  41086,
+        "sha":  "D4515E4E93BC1791D982E164378544CBB03769B15BE2FFDECCDD30ACD8231CF9"
+    },
+    {
+        "rel":  "2.6.11.0-f04-5ae59e87\\lib\\ClashApi.psm1",
+        "size":  9398,
+        "sha":  "653654D6DCBC78F7EBDCD8D8AB1BA0CD50870939893BD4F0E36133195E265D8E"
+    },
+    {
+        "rel":  "2.6.11.0-f04-5ae59e87\\lib\\Config.psm1",
+        "size":  23076,
+        "sha":  "C82F3024AD2409EB06E70B6F0D73B9BBC1EF25C0B1FEF19BA68829BFC6BA9AE9"
+    },
+    {
+        "rel":  "2.6.11.0-f04-5ae59e87\\lib\\Core.psm1",
+        "size":  38841,
+        "sha":  "C42EB9D3CD194FD14E0830F3D63FB7D8202EF0A34C0C3263DD8E3A44878F3A1E"
+    },
+    {
+        "rel":  "2.6.11.0-f04-5ae59e87\\lib\\Executor.psm1",
+        "size":  16103,
+        "sha":  "D6B87AD649C247B9DDBF3D5464FA47D996AC7B351C6AC9C2886811554948121C"
+    },
+    {
+        "rel":  "2.6.11.0-f04-5ae59e87\\lib\\Guard.psm1",
+        "size":  30529,
+        "sha":  "41037A58BF253CCDCC527A328DF85CBEF88DCAF15B866E7F3929D95196AC6E6B"
+    },
+    {
+        "rel":  "2.6.11.0-f04-5ae59e87\\lib\\Journal.psm1",
+        "size":  9012,
+        "sha":  "DE583BF595F53CBC9CF269F96F03FD2CE934AF3E65F50327E12599609DB43D62"
+    },
+    {
+        "rel":  "2.6.11.0-f04-5ae59e87\\lib\\Lock.psm1",
+        "size":  6828,
+        "sha":  "FE8BA75ED5320B556913953C3E92A6E6B35D20046A1D1B233293023388D21201"
+    },
+    {
+        "rel":  "2.6.11.0-f04-5ae59e87\\lib\\Recovery.psm1",
+        "size":  15927,
+        "sha":  "AE1E8F24EFC6F0CF4C403BDA7542C911E2E39981423DAF2F0B175E8C077DE952"
+    },
+    {
+        "rel":  "2.6.11.0-f04-5ae59e87\\lib\\Selector.psm1",
+        "size":  72489,
+        "sha":  "A1E7422A22D3D2BE148C973EB68770D994F26B49F715ADDC6D95BFE4031B0542"
+    },
+    {
+        "rel":  "2.6.11.0-f04-5ae59e87\\lib\\Spec.psm1",
+        "size":  23133,
+        "sha":  "207448A185D3B2810AF3BFAA6906BEE3E08E68CECCA84B864187778BE146A6F8"
+    },
+    {
+        "rel":  "2.6.11.0-f04-5ae59e87\\lib\\SpeedMeter.ps1",
+        "size":  11598,
+        "sha":  "CAA163CE2386B81B7CD5F3D719DF9B644B351DF0662EA7D9D2E516C79FF12BAF"
+    }
+]

@@ -1,0 +1,395 @@
+{
+    "schema":  "clashautonode-build-record/1",
+    "startedAt":  "2026-12-07 15:10:02",
+    "finishedAt":  "2026-12-07 15:10:04",
+    "exitCode":  3,
+    "verdict":  "FAIL",
+    "host":  "VVENHONGFEI2",
+    "psVersion":  "5.1.19041.7291",
+    "psEdition":  "Desktop",
+    "sourceRoot":  "C:\\Users\\Administrator\\Desktop\\ClashAutoNode-Work\\14_exe_build_review\\stage\\release\\src",
+    "workRoot":  "C:\\Users\\Administrator\\Desktop\\ClashAutoNode-Work\\15_exe_build\\build_root",
+    "builderScript":  "C:\\Users\\Administrator\\Desktop\\ClashAutoNode-Work\\14_exe_build_review\\build_f04_stamped.ps1",
+    "expected":  {
+                     "publicVersion":  "2.6.11.0",
+                     "embeddedStamp":  "2.6.11.0-f04-5ae59e87",
+                     "ps2exeVersion":  "1.0.18"
+                 },
+    "tool":  {
+                 "version":  "1.0.18",
+                 "moduleBase":  "C:\\Users\\Administrator\\Desktop\\ClashAutoNode-Work\\14_exe_build_review\\tools\\ps2exe",
+                 "command":  "Invoke-ps2exe",
+                 "commandType":  "Function",
+                 "commandModule":  "ps2exe",
+                 "commandModuleBase":  "C:\\Users\\Administrator\\Desktop\\ClashAutoNode-Work\\14_exe_build_review\\tools\\ps2exe",
+                 "commandSource":  "ps2exe",
+                 "psd1Path":  "C:\\Users\\Administrator\\Desktop\\ClashAutoNode-Work\\14_exe_build_review\\tools\\ps2exe\\ps2exe.psd1",
+                 "psd1Sha256":  "385d548833bab9599ad8f6b936f695a2f107fe172a4f9b411819223563573ba3",
+                 "psm1Sha256":  "e27da8205a1281e0089dbb06036eeaa9568d22c4a26edc0cff66234efe9a735b",
+                 "ps1Sha256":  "94613e703fa2ec67a01255e5917a056a9406fd31c557685b7ae76417f706a09a",
+                 "nupkgSha256":  "692124163d0e71262d76e2f2b2588e1661df28a8f0cf3b1725e47a957afce39f",
+                 "isolated":  true,
+                 "builderScriptSha256":  "d2032bd606b3e19f80df05d0ddca6528d8e196b6eec6ad097e289567a453168a"
+             },
+    "inputs":  [
+                   {
+                       "rel":  "ClashSpeedTest-v2.ps1",
+                       "exists":  true,
+                       "actualBytes":  325874,
+                       "expectedBytes":  325874,
+                       "actualSha":  "bd9eb66597e091ce50f58e1b645549b3422fe8912f0982706e229f6eb57d0632",
+                       "expectedSha":  "bd9eb66597e091ce50f58e1b645549b3422fe8912f0982706e229f6eb57d0632",
+                       "match":  true
+                   },
+                   {
+                       "rel":  "lib\\ClashApi.psm1",
+                       "exists":  true,
+                       "actualBytes":  9398,
+                       "expectedBytes":  9398,
+                       "actualSha":  "653654d6dcbc78f7ebdcd8d8ab1ba0cd50870939893bd4f0e36133195e265d8e",
+                       "expectedSha":  "653654d6dcbc78f7ebdcd8d8ab1ba0cd50870939893bd4f0e36133195e265d8e",
+                       "match":  true
+                   },
+                   {
+                       "rel":  "lib\\Config.psm1",
+                       "exists":  true,
+                       "actualBytes":  23076,
+                       "expectedBytes":  23076,
+                       "actualSha":  "c82f3024ad2409eb06e70b6f0d73b9bbc1ef25c0b1fef19ba68829bfc6ba9ae9",
+                       "expectedSha":  "c82f3024ad2409eb06e70b6f0d73b9bbc1ef25c0b1fef19ba68829bfc6ba9ae9",
+                       "match":  true
+                   },
+                   {
+                       "rel":  "lib\\Core.psm1",
+                       "exists":  true,
+                       "actualBytes":  38841,
+                       "expectedBytes":  38841,
+                       "actualSha":  "c42eb9d3cd194fd14e0830f3d63fb7d8202ef0a34c0c3263dd8e3a44878f3a1e",
+                       "expectedSha":  "c42eb9d3cd194fd14e0830f3d63fb7d8202ef0a34c0c3263dd8e3a44878f3a1e",
+                       "match":  true
+                   },
+                   {
+                       "rel":  "lib\\Executor.psm1",
+                       "exists":  true,
+                       "actualBytes":  16103,
+                       "expectedBytes":  16103,
+                       "actualSha":  "d6b87ad649c247b9ddbf3d5464fa47d996ac7b351c6ac9c2886811554948121c",
+                       "expectedSha":  "d6b87ad649c247b9ddbf3d5464fa47d996ac7b351c6ac9c2886811554948121c",
+                       "match":  true
+                   },
+                   {
+                       "rel":  "lib\\Guard.psm1",
+                       "exists":  true,
+                       "actualBytes":  30529,
+                       "expectedBytes":  30529,
+                       "actualSha":  "41037a58bf253ccdcc527a328df85cbef88dcaf15b866e7f3929d95196ac6e6b",
+                       "expectedSha":  "41037a58bf253ccdcc527a328df85cbef88dcaf15b866e7f3929d95196ac6e6b",
+                       "match":  true
+                   },
+                   {
+                       "rel":  "lib\\Journal.psm1",
+                       "exists":  true,
+                       "actualBytes":  9012,
+                       "expectedBytes":  9012,
+                       "actualSha":  "de583bf595f53cbc9cf269f96f03fd2ce934af3e65f50327e12599609db43d62",
+                       "expectedSha":  "de583bf595f53cbc9cf269f96f03fd2ce934af3e65f50327e12599609db43d62",
+                       "match":  true
+                   },
+                   {
+                       "rel":  "lib\\Lock.psm1",
+                       "exists":  true,
+                       "actualBytes":  6828,
+                       "expectedBytes":  6828,
+                       "actualSha":  "fe8ba75ed5320b556913953c3e92a6e6b35d20046a1d1b233293023388d21201",
+                       "expectedSha":  "fe8ba75ed5320b556913953c3e92a6e6b35d20046a1d1b233293023388d21201",
+                       "match":  true
+                   },
+                   {
+                       "rel":  "lib\\Recovery.psm1",
+                       "exists":  true,
+                       "actualBytes":  15927,
+                       "expectedBytes":  15927,
+                       "actualSha":  "ae1e8f24efc6f0cf4c403bda7542c911e2e39981423daf2f0b175e8c077de952",
+                       "expectedSha":  "ae1e8f24efc6f0cf4c403bda7542c911e2e39981423daf2f0b175e8c077de952",
+                       "match":  true
+                   },
+                   {
+                       "rel":  "lib\\Selector.psm1",
+                       "exists":  true,
+                       "actualBytes":  72489,
+                       "expectedBytes":  72489,
+                       "actualSha":  "a1e7422a22d3d2be148c973eb68770d994f26b49f715addc6d95bfe4031b0542",
+                       "expectedSha":  "a1e7422a22d3d2be148c973eb68770d994f26b49f715addc6d95bfe4031b0542",
+                       "match":  true
+                   },
+                   {
+                       "rel":  "lib\\Spec.psm1",
+                       "exists":  true,
+                       "actualBytes":  23133,
+                       "expectedBytes":  23133,
+                       "actualSha":  "207448a185d3b2810af3bfaa6906bee3e08e68cecca84b864187778be146a6f8",
+                       "expectedSha":  "207448a185d3b2810af3bfaa6906bee3e08e68cecca84b864187778be146a6f8",
+                       "match":  true
+                   },
+                   {
+                       "rel":  "lib\\SpeedMeter.ps1",
+                       "exists":  true,
+                       "actualBytes":  11598,
+                       "expectedBytes":  11598,
+                       "actualSha":  "caa163ce2386b81b7cd5f3d719df9b644b351df0662ea7d9d2e516c79ff12baf",
+                       "expectedSha":  "caa163ce2386b81b7cd5f3d719df9b644b351df0662ea7d9d2e516c79ff12baf",
+                       "match":  true
+                   },
+                   {
+                       "rel":  "tool.ico",
+                       "exists":  true,
+                       "actualBytes":  41086,
+                       "expectedBytes":  41086,
+                       "actualSha":  "d4515e4e93bc1791d982e164378544cbb03769b15be2ffdeccdd30acd8231cf9",
+                       "expectedSha":  "d4515e4e93bc1791d982e164378544cbb03769b15be2ffdeccdd30acd8231cf9",
+                       "match":  true
+                   }
+               ],
+    "environment":  {
+                        "oldExe":  {
+                                       "path":  "C:\\Users\\Administrator\\Desktop\\clash测速软件\\ClashAutoNode-v2.6.11.0.exe",
+                                       "bytes":  442368,
+                                       "sha256":  "6fe617613f672e3ea75d4c2c085f0ca85ab97720e5965a4a0da21b2d6c5c5e34",
+                                       "action":  "PROBE_ONLY"
+                                   },
+                        "runtimeDirs":  [
+                                            "2.6.10.0",
+                                            "2.6.10.1",
+                                            "2.6.11.0",
+                                            "2.6.3.0",
+                                            "2.6.4.0",
+                                            "2.6.5.0",
+                                            "2.6.6.0",
+                                            "2.6.7.0",
+                                            "2.6.8.0",
+                                            "2.6.9.0"
+                                        ]
+                    },
+    "buildInvocation":  {
+                            "command":  "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"C:\\Users\\Administrator\\Desktop\\ClashAutoNode-Work\\14_exe_build_review\\build_f04_stamped.ps1\" -Root \"C:\\Users\\Administrator\\Desktop\\ClashAutoNode-Work\\15_exe_build\\build_root\" -Ps2ExeModule \"C:\\Users\\Administrator\\Desktop\\ClashAutoNode-Work\\14_exe_build_review\\tools\\ps2exe\\ps2exe.psd1\"",
+                            "exitCode":  0,
+                            "stdoutLog":  "C:\\Users\\Administrator\\Desktop\\ClashAutoNode-Work\\15_exe_build\\build_root\\builder.stdout.log",
+                            "stderrLog":  "C:\\Users\\Administrator\\Desktop\\ClashAutoNode-Work\\15_exe_build\\build_root\\builder.stderr.log",
+                            "startedAt":  "2026-12-07 15:10:02"
+                        },
+    "artifact":  {
+                     "path":  "C:\\Users\\Administrator\\Desktop\\ClashAutoNode-Work\\15_exe_build\\build_root\\ClashAutoNode-v2.6.11.0.exe",
+                     "bytes":  505856,
+                     "sha256":  "292e42f058f0c3717d626ef2a898bd98861249caa2234e1f4a3e27a12608d219",
+                     "identity":  {
+                                      "status":  "FAIL",
+                                      "extraction":  "OK",
+                                      "layers":  {
+                                                     "L1":  "PASS",
+                                                     "L2":  "FAIL",
+                                                     "L3":  "NOT_STARTED"
+                                                 },
+                                      "resourceAllResources":  [
+                                                                   "ClashSpeedTest-v2.bundle.ps1"
+                                                               ],
+                                      "resourceCandidateCount":  1,
+                                      "resourceSelected":  "ClashSpeedTest-v2.bundle.ps1"
+                                  },
+                     "versionInfo":  {
+                                         "fileVersion":  "2.6.11.0",
+                                         "productVersion":  "2.6.11.0",
+                                         "embeddedStamp":  "2.6.11.0-f04-5ae59e87",
+                                         "expected":  "2.6.11.0"
+                                     },
+                     "payloadSet":  {
+                                        "fileCount":  12,
+                                        "expectedCount":  13,
+                                        "duplicates":  0,
+                                        "dirEntries":  0,
+                                        "badPath":  0,
+                                        "unknown":  [
+
+                                                    ],
+                                        "missing":  [
+                                                        "ClashSpeedTest-v2.ps1"
+                                                    ],
+                                        "strictOk":  false
+                                    }
+                 },
+    "checks":  [
+                   {
+                       "name":  "environment.psVersion",
+                       "status":  "PASS",
+                       "detail":  "5.1.19041.7291"
+                   },
+                   {
+                       "name":  "environment.pathGuard",
+                       "status":  "PASS",
+                       "detail":  "all paths outside production/runtime; ancestors and targets are not reparse points"
+                   },
+                   {
+                       "name":  "tool.ps2exe",
+                       "status":  "PASS",
+                       "detail":  "1.0.18 @ C:\\Users\\Administrator\\Desktop\\ClashAutoNode-Work\\14_exe_build_review\\tools\\ps2exe cmd=Invoke-ps2exe module=ps2exe"
+                   },
+                   {
+                       "name":  "tool.frozenHashes",
+                       "status":  "PASS",
+                       "detail":  "ps2exe files + builder script match frozen hashes"
+                   },
+                   {
+                       "name":  "input.ClashSpeedTest-v2.ps1",
+                       "status":  "PASS",
+                       "detail":  "325874 B"
+                   },
+                   {
+                       "name":  "input.lib\\ClashApi.psm1",
+                       "status":  "PASS",
+                       "detail":  "9398 B"
+                   },
+                   {
+                       "name":  "input.lib\\Config.psm1",
+                       "status":  "PASS",
+                       "detail":  "23076 B"
+                   },
+                   {
+                       "name":  "input.lib\\Core.psm1",
+                       "status":  "PASS",
+                       "detail":  "38841 B"
+                   },
+                   {
+                       "name":  "input.lib\\Executor.psm1",
+                       "status":  "PASS",
+                       "detail":  "16103 B"
+                   },
+                   {
+                       "name":  "input.lib\\Guard.psm1",
+                       "status":  "PASS",
+                       "detail":  "30529 B"
+                   },
+                   {
+                       "name":  "input.lib\\Journal.psm1",
+                       "status":  "PASS",
+                       "detail":  "9012 B"
+                   },
+                   {
+                       "name":  "input.lib\\Lock.psm1",
+                       "status":  "PASS",
+                       "detail":  "6828 B"
+                   },
+                   {
+                       "name":  "input.lib\\Recovery.psm1",
+                       "status":  "PASS",
+                       "detail":  "15927 B"
+                   },
+                   {
+                       "name":  "input.lib\\Selector.psm1",
+                       "status":  "PASS",
+                       "detail":  "72489 B"
+                   },
+                   {
+                       "name":  "input.lib\\Spec.psm1",
+                       "status":  "PASS",
+                       "detail":  "23133 B"
+                   },
+                   {
+                       "name":  "input.lib\\SpeedMeter.ps1",
+                       "status":  "PASS",
+                       "detail":  "11598 B"
+                   },
+                   {
+                       "name":  "input.tool.ico",
+                       "status":  "PASS",
+                       "detail":  "41086 B"
+                   },
+                   {
+                       "name":  "inputs.all",
+                       "status":  "PASS",
+                       "detail":  "13/13 match frozen baseline"
+                   },
+                   {
+                       "name":  "snapshot.first",
+                       "status":  "PASS",
+                       "detail":  "13 inputs snapshotted and re-checked against baseline"
+                   },
+                   {
+                       "name":  "isolation.productionProbe",
+                       "status":  "PASS",
+                       "detail":  "old exe probed only; runtime dirs: 2.6.10.0,2.6.10.1,2.6.11.0,2.6.3.0,2.6.4.0,2.6.5.0,2.6.6.0,2.6.7.0,2.6.8.0,2.6.9.0"
+                   },
+                   {
+                       "name":  "snapshot.preCopy",
+                       "status":  "PASS",
+                       "detail":  "13/13 unchanged before copy"
+                   },
+                   {
+                       "name":  "workRoot.created",
+                       "status":  "PASS",
+                       "detail":  "workRoot created"
+                   },
+                   {
+                       "name":  "snapshot.postCopy",
+                       "status":  "PASS",
+                       "detail":  "13/13 copies match snapshot"
+                   },
+                   {
+                       "name":  "workRoot.populate",
+                       "status":  "PASS",
+                       "detail":  "13 inputs copied to C:\\Users\\Administrator\\Desktop\\ClashAutoNode-Work\\15_exe_build\\build_root"
+                   },
+                   {
+                       "name":  "snapshot.preInvoke",
+                       "status":  "PASS",
+                       "detail":  "13/13 workRoot copies unchanged before invoke"
+                   },
+                   {
+                       "name":  "workRoot.structure",
+                       "status":  "PASS",
+                       "detail":  "workRoot tree clean; exact 13-entry frozen structure verified before invoke"
+                   },
+                   {
+                       "name":  "tool.preInvokeRecheck",
+                       "status":  "PASS",
+                       "detail":  "tool files and builder script re-verified before subprocess invoke"
+                   },
+                   {
+                       "name":  "build.invoke",
+                       "status":  "PASS",
+                       "detail":  "builder exited 0"
+                   },
+                   {
+                       "name":  "artifact.exists",
+                       "status":  "PASS",
+                       "detail":  "505856 B"
+                   },
+                   {
+                       "name":  "artifact.sha256",
+                       "status":  "PASS",
+                       "detail":  "292e42f058f0c3717d626ef2a898bd98861249caa2234e1f4a3e27a12608d219"
+                   },
+                   {
+                       "name":  "verify.publicVersion",
+                       "status":  "PASS",
+                       "detail":  "file=2.6.11.0 product=2.6.11.0"
+                   },
+                   {
+                       "name":  "verify.embeddedStamp",
+                       "status":  "PASS",
+                       "detail":  "2.6.11.0-f04-5ae59e87"
+                   },
+                   {
+                       "name":  "verify.payloadSet",
+                       "status":  "FAIL",
+                       "detail":  "duplicates=0 dirEntries=0 badPath=0 unknown= missing=ClashSpeedTest-v2.ps1"
+                   }
+               ],
+    "failures":  [
+                     {
+                         "stage":  "verify",
+                         "message":  "payload entry set not exact 13-item baseline",
+                         "at":  "15:10:04"
+                     }
+                 ],
+    "recordDir":  "C:\\Users\\Administrator\\Desktop\\ClashAutoNode-Work\\15_exe_build\\records",
+    "builderScriptSha256":  "d2032bd606b3e19f80df05d0ddca6528d8e196b6eec6ad097e289567a453168a"
+}

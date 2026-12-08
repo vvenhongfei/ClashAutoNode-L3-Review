@@ -1,0 +1,194 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ClashAutoNode BUILD_RECORD 结构定义",
+  "_note": "本文件只定义记录结构。BUILD_RECORD-<时间戳>.json 由 BUILD_EXECUTE.ps1 在运行时生成；expected 为基准值，actual/inputs/artifact 等均为现场采集，禁止预写预期成功结论。失败运行也必须落一份记录。",
+  "type": "object",
+  "required": ["schema", "startedAt", "finishedAt", "exitCode", "verdict", "host", "psVersion", "sourceRoot", "workRoot", "builderScript", "expected", "checks", "failures"],
+  "properties": {
+    "schema": { "type": "string", "const": "clashautonode-build-record/1" },
+    "startedAt": { "type": "string", "description": "构建开始时间 yyyy-MM-dd HH:mm:ss" },
+    "finishedAt": { "type": ["string", "null"], "description": "构建结束时间；未结束为 null" },
+    "exitCode": { "type": ["integer", "null"], "description": "0=全部通过；1=前置检查失败；2=构建失败/产物缺失；3=产物校验失败；4=审计记录未能落盘" },
+    "verdict": { "type": "string", "enum": ["UNKNOWN", "PASS", "FAIL", "NOT_VERIFIED"], "description": "实际结论状态；NOT_VERIFIED 既不等于 FAIL 也不等于 PASS。exitCode=3 时以本字段区分 FAIL / NOT_VERIFIED" },
+    "host": { "type": "string" },
+    "psVersion": { "type": "string", "description": "PowerShell 实际版本，应为 5.1.x" },
+    "psEdition": { "type": "string" },
+    "sourceRoot": { "type": "string", "description": "13 个输入的基准源目录" },
+    "workRoot": { "type": "string", "description": "隔离构建工作目录 build_root" },
+    "builderScript": { "type": "string", "description": "实际调用的构建脚本路径（build_f04_stamped.ps1 副本）" },
+    "builderScriptSha256": { "type": "string", "description": "构建脚本实际 SHA-256，须与已审查冻结版本一致" },
+    "recordDir": { "type": ["string", "null"], "description": "实际写入记录的已验证安全目录；用户目录被守卫拒绝时回退到脚本内安全默认目录" },
+    "expected": {
+      "type": "object",
+      "required": ["publicVersion", "embeddedStamp", "ps2exeVersion"],
+      "properties": {
+        "publicVersion": { "type": "string", "const": "2.6.11.0" },
+        "embeddedStamp": { "type": "string", "const": "2.6.11.0-f04-5ae59e87" },
+        "ps2exeVersion": { "type": "string", "const": "1.0.18" }
+      }
+    },
+    "tool": {
+      "type": ["object", "null"],
+      "description": "现场加载的 ps2exe 工具信息；工具检查未完成时为 null",
+      "properties": {
+        "version": { "type": "string" },
+        "moduleBase": { "type": "string" },
+        "command": { "type": "string" },
+        "commandType": { "type": "string" },
+        "commandModule": { "type": "string", "description": "命令所属模块名，须与已加载隔离 ps2exe 模块一致" },
+        "commandModuleBase": { "type": "string", "description": "命令绑定模块对象的 ModuleBase，须位于隔离目录内" },
+        "commandSource": { "type": "string", "description": "命令来源标识（仅记录，不作为文件路径验证依据）" },
+        "psd1Path": { "type": "string" },
+        "psd1Sha256": { "type": "string" },
+        "psm1Sha256": { "type": "string" },
+        "ps1Sha256": { "type": "string" },
+        "nupkgSha256": { "type": "string" },
+        "isolated": { "type": "boolean", "description": "ModuleBase 是否位于项目隔离目录下" }
+      }
+    },
+    "inputs": {
+      "type": "array",
+      "description": "13 个构建输入的逐项比对记录",
+      "items": {
+        "type": "object",
+        "required": ["rel", "exists", "actualBytes", "actualSha", "match"],
+        "properties": {
+          "rel": { "type": "string" },
+          "exists": { "type": "boolean" },
+          "actualBytes": { "type": ["integer", "null"] },
+          "expectedBytes": { "type": ["integer", "null"] },
+          "actualSha": { "type": ["string", "null"] },
+          "expectedSha": { "type": ["string", "null"] },
+          "match": { "type": "boolean" }
+        }
+      }
+    },
+    "environment": {
+      "type": ["object", "null"],
+      "description": "只读环境探针；不含任何写入动作",
+      "properties": {
+        "oldExe": {
+          "type": "object",
+          "properties": {
+            "path": { "type": "string" },
+            "exists": { "type": "boolean" },
+            "bytes": { "type": ["integer", "null"] },
+            "sha256": { "type": ["string", "null"] },
+            "action": { "type": "string", "const": "PROBE_ONLY" }
+          }
+        },
+        "runtimeDirs": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "buildInvocation": {
+      "type": ["object", "null"],
+      "properties": {
+        "command": { "type": "string" },
+        "exitCode": { "type": "integer", "description": "构建子进程退出码；注意副本工具缺失分支也会 exit 0，故不能单凭它判成功" },
+        "stdoutLog": { "type": "string" },
+        "stderrLog": { "type": "string" },
+        "startedAt": { "type": "string" }
+      }
+    },
+    "artifact": {
+      "type": ["object", "null"],
+      "properties": {
+        "path": { "type": "string" },
+        "bytes": { "type": "integer" },
+        "sha256": { "type": "string" },
+        "versionInfo": {
+          "type": "object",
+          "properties": {
+            "fileVersion": { "type": "string" },
+            "productVersion": { "type": "string" },
+            "embeddedStamp": { "type": ["string", "null"], "description": "内嵌 EmbeddedLibVersion 构建戳" },
+            "expected": { "type": "string" }
+          }
+        },
+        "identity": {
+          "type": "object",
+          "description": "R2 内嵌身份三方对照与 L1/L2/L3 分层",
+          "properties": {
+            "status": { "type": "string", "enum": ["PASS", "FAIL", "NOT_VERIFIED"] },
+            "extraction": { "type": "string", "enum": ["OK", "UNRELIABLE", "NO_CANDIDATE", "AMBIGUOUS", "UNREADABLE", "EXCEPTION"] },
+            "resourceAllResources": { "type": "array", "items": { "type": "string" }, "description": "程序集内全部候选资源名" },
+            "resourceCandidateCount": { "type": "integer", "description": "匹配 *.bundle.ps1 的候选数量" },
+            "resourceSelected": { "type": ["string", "null"], "description": "最终选用的资源名" },
+            "layers": {
+              "type": "object",
+              "properties": {
+                "L1": { "type": "string", "enum": ["PASS", "FAIL", "NOT_VERIFIED"], "description": "构建成功：EXE 存在/哈希/FileVersion/ProductVersion；未完成归一为 NOT_VERIFIED" },
+                "L2": { "type": "string", "enum": ["PASS", "FAIL", "NOT_VERIFIED"], "description": "嵌入完整性：bundle 解包 + 13 项哈希一致 + 戳/特征/token；未完成归一为 NOT_VERIFIED" },
+                "L3": { "type": "string", "description": "运行验证：独立启动/真实加载 runtime/核心功能；本流程 NOT_STARTED" },
+                "frozenBaseline": { "type": "string" },
+                "inputSnapshot": { "type": "string" },
+                "embeddedEntries": { "type": "string" }
+              }
+            }
+          }
+        },
+        "payloadSet": {
+          "type": "object",
+          "description": "ZIP payload 严格集合校验：条目必须恰好等于冻结 13 项，无重复/未知/缺失/异常路径/目录条目",
+          "properties": {
+            "fileCount": { "type": "integer" },
+            "expectedCount": { "type": "integer" },
+            "duplicates": { "type": "integer" },
+            "dirEntries": { "type": "integer" },
+            "badPath": { "type": "integer" },
+            "unknown": { "type": "array", "items": { "type": "string" } },
+            "missing": { "type": "array", "items": { "type": "string" } },
+            "strictOk": { "type": "boolean" }
+          }
+        },
+        "entries": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "rel": { "type": "string" },
+              "present": { "type": "boolean" },
+              "bytes": { "type": ["integer", "null"] },
+              "sha": { "type": ["string", "null"] },
+              "match": { "type": "boolean" }
+            }
+          }
+        },
+        "features": {
+          "type": "object",
+          "description": "F-04 特征计数：New-RemedialDecisionId / $lastSwitchDecisionId / RelationKind / RMY-",
+          "additionalProperties": { "type": "integer" }
+        },
+        "forbiddenTokens": {
+          "type": "object",
+          "description": "禁止 token 在解码 payload 内命中的文件清单，应为空数组",
+          "additionalProperties": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "status", "detail"],
+        "properties": {
+          "name": { "type": "string" },
+          "status": { "type": "string", "enum": ["PASS", "FAIL", "NOT_VERIFIED"] },
+          "detail": { "type": "string" }
+        }
+      }
+    },
+    "failures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["stage", "message", "at"],
+        "properties": {
+          "stage": { "type": "string" },
+          "message": { "type": "string" },
+          "at": { "type": "string" }
+        }
+      }
+    }
+  }
+}

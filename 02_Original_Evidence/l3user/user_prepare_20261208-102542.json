@@ -1,0 +1,48 @@
+﻿{
+    "generatedAt":  "2026-12-08T10:25:42.5057252+08:00",
+    "script":  "stageA3_user_prepare.ps1",
+    "currentUser":  "ClashAutoNodeL3",
+    "isAdmin":  false,
+    "userProfile":  "C:\\Users\\ClashAutoNodeL3",
+    "localAppData":  "C:\\Users\\ClashAutoNodeL3\\AppData\\Local",
+    "dataDir":  "C:\\Users\\ClashAutoNodeL3\\AppData\\Local\\ClashAutoNode-L3\\data",
+    "dataDirWritable":  true,
+    "runtimeExpected":  "C:\\Users\\ClashAutoNodeL3\\AppData\\Local\\ClashAutoNode\\runtime\\2.6.11.0",
+    "runtimeExistsBefore":  false,
+    "prodDataPath":  "C:\\Users\\Administrator\\AppData\\Local\\ClashAutoNode",
+    "prodRuntimePath":  "C:\\Users\\Administrator\\AppData\\Local\\ClashAutoNode\\runtime",
+    "prodDataWriteAccess":  "ACCESS_DENIED",
+    "prodRuntimeWriteAccess":  "ACCESS_DENIED",
+    "exePath":  "C:\\ProgramData\\ClashAutoNode-L3\\bin\\ClashAutoNode-v2.6.11.0.exe",
+    "exeExists":  true,
+    "exeSize":  505856,
+    "exeSha256":  "292E42F058F0C3717D626EF2A898BD98861249CAA2234E1F4A3E27A12608D219",
+    "hashMatch":  true,
+    "runningClashProcesses":  [
+
+                              ],
+    "configPath":  "C:\\Users\\ClashAutoNodeL3\\AppData\\Local\\ClashAutoNode-L3\\data\\config.v2.json",
+    "configExists":  true,
+    "controller":  "http://127.0.0.1:9091",
+    "autoRun":  false,
+    "saveConfig":  true,
+    "guardEnabled":  false,
+    "observeOnly":  true,
+    "autoSwitchAutoFlags":  {
+                                "StallEnabled":  false,
+                                "FailEnabled":  false,
+                                "FullRetestEnabled":  false,
+                                "LatStallEnabled":  false,
+                                "AdaptiveInterval":  false
+                            },
+    "secretState":  "EMPTY",
+    "secretDpapiDecryptOk":  false,
+    "secretLength":  0,
+    "overridesApplied":  false,
+    "warnings":  [
+                     "Secret empty: enter it in the app UI and save before the gate."
+                 ],
+    "blockers":  [
+
+                 ]
+}

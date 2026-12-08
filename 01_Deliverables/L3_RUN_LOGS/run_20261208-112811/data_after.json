@@ -1,0 +1,17 @@
+{
+    "config.v2.json.bak":  {
+                               "size":  2628,
+                               "lastWrite":  "2026-12-08T11:28:14.7663982+08:00",
+                               "sha":  "3877EB2EBE9097DC44289CC0BFB24760FDD0BFCEBD802E33B7720E3C15AEA254"
+                           },
+    "generation.json":  {
+                            "size":  55,
+                            "lastWrite":  "2026-12-08T10:30:57.8592200+08:00",
+                            "sha":  "4B44D9BECFB7C9A44E57D13030CC5C8E2E4F7F31B3B57FEBAEA48DE767318682"
+                        },
+    "config.v2.json":  {
+                           "size":  2628,
+                           "lastWrite":  "2026-12-08T11:31:15.4195005+08:00",
+                           "sha":  "31D20F090B2B714056DC732A651D37AC1978BB7655BFE9C7AD54EB5771008DD2"
+                       }
+}

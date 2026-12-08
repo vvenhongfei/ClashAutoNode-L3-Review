@@ -1,0 +1,4 @@
+# 第十二轮冻结目录顶层产物 SHA-256（不含 package\ 解压快照，快照以包内 SUMS 为准）
+769fb42d8defc94cdefd61b28b6fe3d9299c034959d9ae96378d008031d3f945    71007 B  15_exe_build.zip
+ce776088188892c973254c70b5ca7c63fa25308e5d633359b66b7d450b1c6eff     5332 B  BUILD_MATERIAL_FREEZE.md
+c727aa348dee916cbdd93c1ec401ad465ced5d2f018a15db47bd41ca14aae874     1155 B  zip_entries_sha256.txt

@@ -1,0 +1,85 @@
+{
+    "generatedAt":  "2026-12-08T11:28:12.1688982+08:00",
+    "runId":  "20261208-112811",
+    "identity":  "VVENHONGFEI2\\ClashAutoNodeL3",
+    "isAdmin":  false,
+    "dataDir":  "C:\\Users\\ClashAutoNodeL3\\AppData\\Local\\ClashAutoNode-L3\\data",
+    "exe":  "C:\\ProgramData\\ClashAutoNode-L3\\bin\\ClashAutoNode-v2.6.11.0.exe",
+    "exeSize":  505856,
+    "exeSha":  "292E42F058F0C3717D626EF2A898BD98861249CAA2234E1F4A3E27A12608D219",
+    "gatewayLog":  "C:\\ProgramData\\ClashAutoNode-L3\\evidence\\gateway.log",
+    "gatewayStartLines":  35,
+    "netBefore":  {
+                      "receivedBytes":  23776171246,
+                      "adapters":  "以太网"
+                  },
+    "dataBefore":  {
+                       "config.v2.json.bak":  {
+                                                  "size":  2628,
+                                                  "lastWrite":  "2026-12-08T10:31:27.1192112+08:00",
+                                                  "sha":  "2DDE3AEB18A681430507CDF4CC4FBB5A8F3702D267747C73035EB0FC889F1345"
+                                              },
+                       "generation.json":  {
+                                               "size":  55,
+                                               "lastWrite":  "2026-12-08T10:30:57.8592200+08:00",
+                                               "sha":  "4B44D9BECFB7C9A44E57D13030CC5C8E2E4F7F31B3B57FEBAEA48DE767318682"
+                                           },
+                       "config.v2.json":  {
+                                              "size":  2628,
+                                              "lastWrite":  "2026-12-08T10:32:37.8165922+08:00",
+                                              "sha":  "7C80B9D8872157C3FE00EFB4BC59B1C577C5A24C8E8B94428283719D75387940"
+                                          }
+                   },
+    "checks":  [
+                   {
+                       "id":  "user",
+                       "ok":  true,
+                       "detail":  "identity=VVENHONGFEI2\\ClashAutoNodeL3 admin=False"
+                   },
+                   {
+                       "id":  "notAdmin",
+                       "ok":  true,
+                       "detail":  "standard user required"
+                   },
+                   {
+                       "id":  "dataDir",
+                       "ok":  true,
+                       "detail":  "dataDir=C:\\Users\\ClashAutoNodeL3\\AppData\\Local\\ClashAutoNode-L3\\data"
+                   },
+                   {
+                       "id":  "dataWritable",
+                       "ok":  true,
+                       "detail":  "write probe"
+                   },
+                   {
+                       "id":  "exeHash",
+                       "ok":  true,
+                       "detail":  "size=505856 sha=292E42F058F0C3717D626EF2A898BD98861249CAA2234E1F4A3E27A12608D219"
+                   },
+                   {
+                       "id":  "noExistingProcess",
+                       "ok":  true,
+                       "detail":  "existing=0"
+                   },
+                   {
+                       "id":  "gateway9091",
+                       "ok":  true,
+                       "detail":  "GET-only gateway must be listening"
+                   },
+                   {
+                       "id":  "config",
+                       "ok":  true,
+                       "detail":  "ctrl=http://127.0.0.1:9091 AutoRun=False Save=True Guard=False Observe=True Close=exit autoSwitchOff=True secretDpapi=True"
+                   },
+                   {
+                       "id":  "dpapiSecret",
+                       "ok":  true,
+                       "detail":  "DPAPI decrypt length=10 (plaintext never logged)"
+                   },
+                   {
+                       "id":  "netMeter",
+                       "ok":  true,
+                       "detail":  "physical adapter=以太网 recv=23776171246"
+                   }
+               ]
+}

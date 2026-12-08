@@ -1,0 +1,230 @@
+{
+    "schema":  "clashautonode-verify-report/1",
+    "verifiedAt":  "2026-12-07 15:28:28",
+    "host":  "VVENHONGFEI2",
+    "psVersion":  "5.1.19041.7291",
+    "exePath":  "C:\\Users\\Administrator\\Desktop\\ClashAutoNode-Work\\15_exe_build\\build_root\\ClashAutoNode-v2.6.11.0.exe",
+    "reportDir":  "C:\\Users\\Administrator\\Desktop\\ClashAutoNode-Work\\15_exe_build\\rev_round12_verify\\patched\\records",
+    "expected":  {
+                     "publicVersion":  "2.6.11.0",
+                     "embeddedStamp":  "2.6.11.0-f04-5ae59e87"
+                 },
+    "artifact":  {
+                     "path":  "C:\\Users\\Administrator\\Desktop\\ClashAutoNode-Work\\15_exe_build\\build_root\\ClashAutoNode-v2.6.11.0.exe",
+                     "bytes":  505856,
+                     "sha256":  "292e42f058f0c3717d626ef2a898bd98861249caa2234e1f4a3e27a12608d219",
+                     "versionInfo":  {
+                                         "fileVersion":  "2.6.11.0",
+                                         "productVersion":  "2.6.11.0",
+                                         "embeddedStamp":  "2.6.11.0-f04-5ae59e87"
+                                     },
+                     "resourceAllResources":  [
+                                                  "ClashSpeedTest-v2.bundle.ps1"
+                                              ],
+                     "resourceCandidateCount":  1,
+                     "resourceSelected":  "ClashSpeedTest-v2.bundle.ps1",
+                     "bundleBody":  {
+                                        "present":  false,
+                                        "sourcePath":  "C:\\Users\\Administrator\\Desktop\\ClashAutoNode-Work\\15_exe_build\\14_exe_build_review\\stage\\release\\src\\ClashSpeedTest-v2.ps1",
+                                        "sourceBytes":  null,
+                                        "sourceSha":  null,
+                                        "sourceLines":  0,
+                                        "bundleLines":  0,
+                                        "strippedLines":  0,
+                                        "identical":  false,
+                                        "match":  false,
+                                        "error":  "frozen body source missing: C:\\Users\\Administrator\\Desktop\\ClashAutoNode-Work\\15_exe_build\\14_exe_build_review\\stage\\release\\src\\ClashSpeedTest-v2.ps1"
+                                    },
+                     "payloadSet":  {
+                                        "fileCount":  12,
+                                        "expectedCount":  12,
+                                        "duplicates":  0,
+                                        "dirEntries":  0,
+                                        "badPath":  0,
+                                        "unknown":  [
+
+                                                    ],
+                                        "missing":  [
+
+                                                    ],
+                                        "strictOk":  true
+                                    },
+                     "entries":  [
+                                     {
+                                         "rel":  "lib/ClashApi.psm1",
+                                         "present":  true,
+                                         "bytes":  9398,
+                                         "sha":  "653654d6dcbc78f7ebdcd8d8ab1ba0cd50870939893bd4f0e36133195e265d8e",
+                                         "match":  true
+                                     },
+                                     {
+                                         "rel":  "lib/Config.psm1",
+                                         "present":  true,
+                                         "bytes":  23076,
+                                         "sha":  "c82f3024ad2409eb06e70b6f0d73b9bbc1ef25c0b1fef19ba68829bfc6ba9ae9",
+                                         "match":  true
+                                     },
+                                     {
+                                         "rel":  "lib/Core.psm1",
+                                         "present":  true,
+                                         "bytes":  38841,
+                                         "sha":  "c42eb9d3cd194fd14e0830f3d63fb7d8202ef0a34c0c3263dd8e3a44878f3a1e",
+                                         "match":  true
+                                     },
+                                     {
+                                         "rel":  "lib/Executor.psm1",
+                                         "present":  true,
+                                         "bytes":  16103,
+                                         "sha":  "d6b87ad649c247b9ddbf3d5464fa47d996ac7b351c6ac9c2886811554948121c",
+                                         "match":  true
+                                     },
+                                     {
+                                         "rel":  "lib/Guard.psm1",
+                                         "present":  true,
+                                         "bytes":  30529,
+                                         "sha":  "41037a58bf253ccdcc527a328df85cbef88dcaf15b866e7f3929d95196ac6e6b",
+                                         "match":  true
+                                     },
+                                     {
+                                         "rel":  "lib/Journal.psm1",
+                                         "present":  true,
+                                         "bytes":  9012,
+                                         "sha":  "de583bf595f53cbc9cf269f96f03fd2ce934af3e65f50327e12599609db43d62",
+                                         "match":  true
+                                     },
+                                     {
+                                         "rel":  "lib/Lock.psm1",
+                                         "present":  true,
+                                         "bytes":  6828,
+                                         "sha":  "fe8ba75ed5320b556913953c3e92a6e6b35d20046a1d1b233293023388d21201",
+                                         "match":  true
+                                     },
+                                     {
+                                         "rel":  "lib/Recovery.psm1",
+                                         "present":  true,
+                                         "bytes":  15927,
+                                         "sha":  "ae1e8f24efc6f0cf4c403bda7542c911e2e39981423daf2f0b175e8c077de952",
+                                         "match":  true
+                                     },
+                                     {
+                                         "rel":  "lib/Selector.psm1",
+                                         "present":  true,
+                                         "bytes":  72489,
+                                         "sha":  "a1e7422a22d3d2be148c973eb68770d994f26b49f715addc6d95bfe4031b0542",
+                                         "match":  true
+                                     },
+                                     {
+                                         "rel":  "lib/Spec.psm1",
+                                         "present":  true,
+                                         "bytes":  23133,
+                                         "sha":  "207448a185d3b2810af3bfaa6906bee3e08e68cecca84b864187778be146a6f8",
+                                         "match":  true
+                                     },
+                                     {
+                                         "rel":  "lib/SpeedMeter.ps1",
+                                         "present":  true,
+                                         "bytes":  11598,
+                                         "sha":  "caa163ce2386b81b7cd5f3d719df9b644b351df0662ea7d9d2e516c79ff12baf",
+                                         "match":  true
+                                     },
+                                     {
+                                         "rel":  "tool.ico",
+                                         "present":  true,
+                                         "bytes":  41086,
+                                         "sha":  "d4515e4e93bc1791d982e164378544cbb03769b15be2ffdeccdd30acd8231cf9",
+                                         "match":  true
+                                     }
+                                 ],
+                     "features":  {
+                                      "New-RemedialDecisionId":  3,
+                                      "$lastSwitchDecisionId":  7,
+                                      "RelationKind":  1,
+                                      "RMY-":  5
+                                  },
+                     "forbiddenTokens":  {
+                                             "CLASHAUTONODE_FAULT":  {
+                                                                         "bodyHits":  0,
+                                                                         "payload":  [
+
+                                                                                     ]
+                                                                     },
+                                             "CLASHAUTONODE_DEBUG":  {
+                                                                         "bodyHits":  0,
+                                                                         "payload":  [
+
+                                                                                     ]
+                                                                     },
+                                             "FAULT_INJECT":  {
+                                                                  "bodyHits":  0,
+                                                                  "payload":  [
+
+                                                                              ]
+                                                              },
+                                             "Mock-Controller":  {
+                                                                     "bodyHits":  0,
+                                                                     "payload":  [
+
+                                                                                 ]
+                                                                 },
+                                             "Set-MockMode":  {
+                                                                  "bodyHits":  0,
+                                                                  "payload":  [
+
+                                                                              ]
+                                                              }
+                                         }
+                 },
+    "layers":  {
+                   "L1":  "PASS",
+                   "L2":  "NOT_VERIFIED",
+                   "L3":  "NOT_STARTED"
+               },
+    "checks":  [
+                   {
+                       "name":  "artifact.exists",
+                       "status":  "PASS",
+                       "detail":  "505856 B"
+                   },
+                   {
+                       "name":  "artifact.sha256",
+                       "status":  "PASS",
+                       "detail":  "292e42f058f0c3717d626ef2a898bd98861249caa2234e1f4a3e27a12608d219"
+                   },
+                   {
+                       "name":  "publicVersion",
+                       "status":  "PASS",
+                       "detail":  "file=2.6.11.0 product=2.6.11.0"
+                   },
+                   {
+                       "name":  "bundle.resource",
+                       "status":  "PASS",
+                       "detail":  "ClashSpeedTest-v2.bundle.ps1"
+                   },
+                   {
+                       "name":  "embeddedStamp",
+                       "status":  "PASS",
+                       "detail":  "2.6.11.0-f04-5ae59e87"
+                   },
+                   {
+                       "name":  "bundleBody",
+                       "status":  "NOT_VERIFIED",
+                       "detail":  "frozen body source missing: C:\\Users\\Administrator\\Desktop\\ClashAutoNode-Work\\15_exe_build\\14_exe_build_review\\stage\\release\\src\\ClashSpeedTest-v2.ps1"
+                   },
+                   {
+                       "name":  "payloadEntries",
+                       "status":  "PASS",
+                       "detail":  "12/12 payload entries match baseline; entry set exact"
+                   },
+                   {
+                       "name":  "f04Features",
+                       "status":  "PASS",
+                       "detail":  "{\"New-RemedialDecisionId\":3,\"$lastSwitchDecisionId\":7,\"RelationKind\":1,\"RMY-\":5}"
+                   },
+                   {
+                       "name":  "forbiddenTokens",
+                       "status":  "PASS",
+                       "detail":  "0 hits in bundle body and 12 decoded payload entries"
+                   }
+               ],
+    "verdict":  "NOT_VERIFIED"
+}

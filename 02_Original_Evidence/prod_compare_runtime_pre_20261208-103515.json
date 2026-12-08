@@ -1,0 +1,1320 @@
+{
+    "generatedAt":  "2026-12-08T10:35:16.5946914+08:00",
+    "root":  "C:\\Users\\Administrator\\AppData\\Local\\ClashAutoNode\\runtime",
+    "baselineCsv":  "C:\\ProgramData\\ClashAutoNode-L3\\evidence\\prod_runtime_baseline_20261208-093030.csv",
+    "baselineCount":  130,
+    "currentCount":  130,
+    "unchanged":  0,
+    "changedCount":  130,
+    "removedCount":  0,
+    "addedCount":  0,
+    "changed":  [
+                    {
+                        "rel":  "2.6.10.0\\.stamp",
+                        "fields":  "sha256",
+                        "baseSize":  "8",
+                        "curSize":  8,
+                        "baseSha":  null,
+                        "curSha":  "F4D0642B66A5302002377EE8DE1E2B5924EBA270AA81DA7B194E4E73C706580E",
+                        "baseLw":  "2026-12-02 16:47:46.288",
+                        "curLw":  "2026-12-02 16:47:46.288"
+                    },
+                    {
+                        "rel":  "2.6.10.0\\tool.ico",
+                        "fields":  "sha256",
+                        "baseSize":  "41086",
+                        "curSize":  41086,
+                        "baseSha":  null,
+                        "curSha":  "D4515E4E93BC1791D982E164378544CBB03769B15BE2FFDECCDD30ACD8231CF9",
+                        "baseLw":  "2026-12-02 16:47:46.285",
+                        "curLw":  "2026-12-02 16:47:46.285"
+                    },
+                    {
+                        "rel":  "2.6.10.0\\lib\\ClashApi.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "9398",
+                        "curSize":  9398,
+                        "baseSha":  null,
+                        "curSha":  "653654D6DCBC78F7EBDCD8D8AB1BA0CD50870939893BD4F0E36133195E265D8E",
+                        "baseLw":  "2026-12-02 16:47:46.278",
+                        "curLw":  "2026-12-02 16:47:46.278"
+                    },
+                    {
+                        "rel":  "2.6.10.0\\lib\\Config.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "20425",
+                        "curSize":  20425,
+                        "baseSha":  null,
+                        "curSha":  "5D047948A1AE727BB2725F1B52551669DC3399A37E5A4EB113EA7AFC8D27E592",
+                        "baseLw":  "2026-12-02 16:47:46.279",
+                        "curLw":  "2026-12-02 16:47:46.279"
+                    },
+                    {
+                        "rel":  "2.6.10.0\\lib\\Core.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "38400",
+                        "curSize":  38400,
+                        "baseSha":  null,
+                        "curSha":  "496A0B5315B035BE75FBB48011C92D8C69C49495669010B3A27716A1FB8BB516",
+                        "baseLw":  "2026-12-02 16:47:46.276",
+                        "curLw":  "2026-12-02 16:47:46.276"
+                    },
+                    {
+                        "rel":  "2.6.10.0\\lib\\Executor.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "15415",
+                        "curSize":  15415,
+                        "baseSha":  null,
+                        "curSha":  "954D6DC5792B8CD51E9624BFA7F8487441FE5A3E1D2C62993A5D6C7F42F10894",
+                        "baseLw":  "2026-12-02 16:47:46.283",
+                        "curLw":  "2026-12-02 16:47:46.283"
+                    },
+                    {
+                        "rel":  "2.6.10.0\\lib\\Guard.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "30529",
+                        "curSize":  30529,
+                        "baseSha":  null,
+                        "curSha":  "41037A58BF253CCDCC527A328DF85CBEF88DCAF15B866E7F3929D95196AC6E6B",
+                        "baseLw":  "2026-12-02 16:47:46.279",
+                        "curLw":  "2026-12-02 16:47:46.279"
+                    },
+                    {
+                        "rel":  "2.6.10.0\\lib\\Journal.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "9012",
+                        "curSize":  9012,
+                        "baseSha":  null,
+                        "curSha":  "DE583BF595F53CBC9CF269F96F03FD2CE934AF3E65F50327E12599609DB43D62",
+                        "baseLw":  "2026-12-02 16:47:46.282",
+                        "curLw":  "2026-12-02 16:47:46.282"
+                    },
+                    {
+                        "rel":  "2.6.10.0\\lib\\Lock.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "4483",
+                        "curSize":  4483,
+                        "baseSha":  null,
+                        "curSha":  "A1FE5D2D246C7BC3105499A32578DA2EAA3BCC382C4DD2BAC0C27930364E512B",
+                        "baseLw":  "2026-12-02 16:47:46.281",
+                        "curLw":  "2026-12-02 16:47:46.281"
+                    },
+                    {
+                        "rel":  "2.6.10.0\\lib\\Recovery.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "15927",
+                        "curSize":  15927,
+                        "baseSha":  null,
+                        "curSha":  "AE1E8F24EFC6F0CF4C403BDA7542C911E2E39981423DAF2F0B175E8C077DE952",
+                        "baseLw":  "2026-12-02 16:47:46.284",
+                        "curLw":  "2026-12-02 16:47:46.284"
+                    },
+                    {
+                        "rel":  "2.6.10.0\\lib\\Selector.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "44158",
+                        "curSize":  44158,
+                        "baseSha":  null,
+                        "curSha":  "A6954DAFA871E721C6998DC3CAA3200815015D8D748AED5541A3C21BAA5C764C",
+                        "baseLw":  "2026-12-02 16:47:46.280",
+                        "curLw":  "2026-12-02 16:47:46.280"
+                    },
+                    {
+                        "rel":  "2.6.10.0\\lib\\Spec.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "23133",
+                        "curSize":  23133,
+                        "baseSha":  null,
+                        "curSha":  "207448A185D3B2810AF3BFAA6906BEE3E08E68CECCA84B864187778BE146A6F8",
+                        "baseLw":  "2026-12-02 16:47:46.281",
+                        "curLw":  "2026-12-02 16:47:46.281"
+                    },
+                    {
+                        "rel":  "2.6.10.0\\lib\\SpeedMeter.ps1",
+                        "fields":  "sha256",
+                        "baseSize":  "11598",
+                        "curSize":  11598,
+                        "baseSha":  null,
+                        "curSha":  "CAA163CE2386B81B7CD5F3D719DF9B644B351DF0662EA7D9D2E516C79FF12BAF",
+                        "baseLw":  "2026-12-02 16:47:46.284",
+                        "curLw":  "2026-12-02 16:47:46.284"
+                    },
+                    {
+                        "rel":  "2.6.10.1\\.stamp",
+                        "fields":  "sha256",
+                        "baseSize":  "8",
+                        "curSize":  8,
+                        "baseSha":  null,
+                        "curSha":  "F28FB9A3903B28556A3247D3FDE2A6D617F80E5F5475AF42F98673D4F64CA31C",
+                        "baseLw":  "2026-12-02 17:23:41.811",
+                        "curLw":  "2026-12-02 17:23:41.811"
+                    },
+                    {
+                        "rel":  "2.6.10.1\\tool.ico",
+                        "fields":  "sha256",
+                        "baseSize":  "41086",
+                        "curSize":  41086,
+                        "baseSha":  null,
+                        "curSha":  "D4515E4E93BC1791D982E164378544CBB03769B15BE2FFDECCDD30ACD8231CF9",
+                        "baseLw":  "2026-12-02 17:23:41.808",
+                        "curLw":  "2026-12-02 17:23:41.808"
+                    },
+                    {
+                        "rel":  "2.6.10.1\\lib\\ClashApi.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "9398",
+                        "curSize":  9398,
+                        "baseSha":  null,
+                        "curSha":  "653654D6DCBC78F7EBDCD8D8AB1BA0CD50870939893BD4F0E36133195E265D8E",
+                        "baseLw":  "2026-12-02 17:23:41.800",
+                        "curLw":  "2026-12-02 17:23:41.800"
+                    },
+                    {
+                        "rel":  "2.6.10.1\\lib\\Config.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "20425",
+                        "curSize":  20425,
+                        "baseSha":  null,
+                        "curSha":  "5D047948A1AE727BB2725F1B52551669DC3399A37E5A4EB113EA7AFC8D27E592",
+                        "baseLw":  "2026-12-02 17:23:41.801",
+                        "curLw":  "2026-12-02 17:23:41.801"
+                    },
+                    {
+                        "rel":  "2.6.10.1\\lib\\Core.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "38400",
+                        "curSize":  38400,
+                        "baseSha":  null,
+                        "curSha":  "496A0B5315B035BE75FBB48011C92D8C69C49495669010B3A27716A1FB8BB516",
+                        "baseLw":  "2026-12-02 17:23:41.798",
+                        "curLw":  "2026-12-02 17:23:41.798"
+                    },
+                    {
+                        "rel":  "2.6.10.1\\lib\\Executor.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "15415",
+                        "curSize":  15415,
+                        "baseSha":  null,
+                        "curSha":  "954D6DC5792B8CD51E9624BFA7F8487441FE5A3E1D2C62993A5D6C7F42F10894",
+                        "baseLw":  "2026-12-02 17:23:41.806",
+                        "curLw":  "2026-12-02 17:23:41.806"
+                    },
+                    {
+                        "rel":  "2.6.10.1\\lib\\Guard.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "30529",
+                        "curSize":  30529,
+                        "baseSha":  null,
+                        "curSha":  "41037A58BF253CCDCC527A328DF85CBEF88DCAF15B866E7F3929D95196AC6E6B",
+                        "baseLw":  "2026-12-02 17:23:41.802",
+                        "curLw":  "2026-12-02 17:23:41.802"
+                    },
+                    {
+                        "rel":  "2.6.10.1\\lib\\Journal.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "9012",
+                        "curSize":  9012,
+                        "baseSha":  null,
+                        "curSha":  "DE583BF595F53CBC9CF269F96F03FD2CE934AF3E65F50327E12599609DB43D62",
+                        "baseLw":  "2026-12-02 17:23:41.805",
+                        "curLw":  "2026-12-02 17:23:41.805"
+                    },
+                    {
+                        "rel":  "2.6.10.1\\lib\\Lock.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "4483",
+                        "curSize":  4483,
+                        "baseSha":  null,
+                        "curSha":  "A1FE5D2D246C7BC3105499A32578DA2EAA3BCC382C4DD2BAC0C27930364E512B",
+                        "baseLw":  "2026-12-02 17:23:41.804",
+                        "curLw":  "2026-12-02 17:23:41.804"
+                    },
+                    {
+                        "rel":  "2.6.10.1\\lib\\Recovery.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "15927",
+                        "curSize":  15927,
+                        "baseSha":  null,
+                        "curSha":  "AE1E8F24EFC6F0CF4C403BDA7542C911E2E39981423DAF2F0B175E8C077DE952",
+                        "baseLw":  "2026-12-02 17:23:41.806",
+                        "curLw":  "2026-12-02 17:23:41.806"
+                    },
+                    {
+                        "rel":  "2.6.10.1\\lib\\Selector.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "44158",
+                        "curSize":  44158,
+                        "baseSha":  null,
+                        "curSha":  "A6954DAFA871E721C6998DC3CAA3200815015D8D748AED5541A3C21BAA5C764C",
+                        "baseLw":  "2026-12-02 17:23:41.803",
+                        "curLw":  "2026-12-02 17:23:41.803"
+                    },
+                    {
+                        "rel":  "2.6.10.1\\lib\\Spec.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "23133",
+                        "curSize":  23133,
+                        "baseSha":  null,
+                        "curSha":  "207448A185D3B2810AF3BFAA6906BEE3E08E68CECCA84B864187778BE146A6F8",
+                        "baseLw":  "2026-12-02 17:23:41.803",
+                        "curLw":  "2026-12-02 17:23:41.803"
+                    },
+                    {
+                        "rel":  "2.6.10.1\\lib\\SpeedMeter.ps1",
+                        "fields":  "sha256",
+                        "baseSize":  "11598",
+                        "curSize":  11598,
+                        "baseSha":  null,
+                        "curSha":  "CAA163CE2386B81B7CD5F3D719DF9B644B351DF0662EA7D9D2E516C79FF12BAF",
+                        "baseLw":  "2026-12-02 17:23:41.807",
+                        "curLw":  "2026-12-02 17:23:41.807"
+                    },
+                    {
+                        "rel":  "2.6.11.0\\.stamp",
+                        "fields":  "sha256",
+                        "baseSize":  "8",
+                        "curSize":  8,
+                        "baseSha":  null,
+                        "curSha":  "73CECC9506D920E261A8F004198E8D31C2649E271F5CCD3744A187F0E988C472",
+                        "baseLw":  "2026-12-02 18:05:15.447",
+                        "curLw":  "2026-12-02 18:05:15.447"
+                    },
+                    {
+                        "rel":  "2.6.11.0\\tool.ico",
+                        "fields":  "sha256",
+                        "baseSize":  "41086",
+                        "curSize":  41086,
+                        "baseSha":  null,
+                        "curSha":  "D4515E4E93BC1791D982E164378544CBB03769B15BE2FFDECCDD30ACD8231CF9",
+                        "baseLw":  "2026-12-02 18:05:15.444",
+                        "curLw":  "2026-12-02 18:05:15.444"
+                    },
+                    {
+                        "rel":  "2.6.11.0\\lib\\ClashApi.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "9398",
+                        "curSize":  9398,
+                        "baseSha":  null,
+                        "curSha":  "653654D6DCBC78F7EBDCD8D8AB1BA0CD50870939893BD4F0E36133195E265D8E",
+                        "baseLw":  "2026-12-02 18:05:15.437",
+                        "curLw":  "2026-12-02 18:05:15.437"
+                    },
+                    {
+                        "rel":  "2.6.11.0\\lib\\Config.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "21674",
+                        "curSize":  21674,
+                        "baseSha":  null,
+                        "curSha":  "64933FA9EAA37DC325072C9F3303ACE89C5572D1FC63743E3BC51187D5929F68",
+                        "baseLw":  "2026-12-02 18:05:15.438",
+                        "curLw":  "2026-12-02 18:05:15.438"
+                    },
+                    {
+                        "rel":  "2.6.11.0\\lib\\Core.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "38468",
+                        "curSize":  38468,
+                        "baseSha":  null,
+                        "curSha":  "0B90AD1ACB921D7EF88F86E0BE73959FF1064A70AB722F8CC2B25BDD30FC08C4",
+                        "baseLw":  "2026-12-02 18:05:15.434",
+                        "curLw":  "2026-12-02 18:05:15.434"
+                    },
+                    {
+                        "rel":  "2.6.11.0\\lib\\Executor.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "15415",
+                        "curSize":  15415,
+                        "baseSha":  null,
+                        "curSha":  "954D6DC5792B8CD51E9624BFA7F8487441FE5A3E1D2C62993A5D6C7F42F10894",
+                        "baseLw":  "2026-12-02 18:05:15.443",
+                        "curLw":  "2026-12-02 18:05:15.443"
+                    },
+                    {
+                        "rel":  "2.6.11.0\\lib\\Guard.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "30529",
+                        "curSize":  30529,
+                        "baseSha":  null,
+                        "curSha":  "41037A58BF253CCDCC527A328DF85CBEF88DCAF15B866E7F3929D95196AC6E6B",
+                        "baseLw":  "2026-12-02 18:05:15.439",
+                        "curLw":  "2026-12-02 18:05:15.439"
+                    },
+                    {
+                        "rel":  "2.6.11.0\\lib\\Journal.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "9012",
+                        "curSize":  9012,
+                        "baseSha":  null,
+                        "curSha":  "DE583BF595F53CBC9CF269F96F03FD2CE934AF3E65F50327E12599609DB43D62",
+                        "baseLw":  "2026-12-02 18:05:15.442",
+                        "curLw":  "2026-12-02 18:05:15.442"
+                    },
+                    {
+                        "rel":  "2.6.11.0\\lib\\Lock.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "4483",
+                        "curSize":  4483,
+                        "baseSha":  null,
+                        "curSha":  "A1FE5D2D246C7BC3105499A32578DA2EAA3BCC382C4DD2BAC0C27930364E512B",
+                        "baseLw":  "2026-12-02 18:05:15.441",
+                        "curLw":  "2026-12-02 18:05:15.441"
+                    },
+                    {
+                        "rel":  "2.6.11.0\\lib\\Recovery.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "15927",
+                        "curSize":  15927,
+                        "baseSha":  null,
+                        "curSha":  "AE1E8F24EFC6F0CF4C403BDA7542C911E2E39981423DAF2F0B175E8C077DE952",
+                        "baseLw":  "2026-12-02 18:05:15.443",
+                        "curLw":  "2026-12-02 18:05:15.443"
+                    },
+                    {
+                        "rel":  "2.6.11.0\\lib\\Selector.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "50961",
+                        "curSize":  50961,
+                        "baseSha":  null,
+                        "curSha":  "B9AD8946224DF0E1DFBE18BCB6CE8A7D75F0EA1CDD553A7C0554E4AD0ADDEF9E",
+                        "baseLw":  "2026-12-02 18:05:15.440",
+                        "curLw":  "2026-12-02 18:05:15.440"
+                    },
+                    {
+                        "rel":  "2.6.11.0\\lib\\Spec.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "23133",
+                        "curSize":  23133,
+                        "baseSha":  null,
+                        "curSha":  "207448A185D3B2810AF3BFAA6906BEE3E08E68CECCA84B864187778BE146A6F8",
+                        "baseLw":  "2026-12-02 18:05:15.440",
+                        "curLw":  "2026-12-02 18:05:15.440"
+                    },
+                    {
+                        "rel":  "2.6.11.0\\lib\\SpeedMeter.ps1",
+                        "fields":  "sha256",
+                        "baseSize":  "11598",
+                        "curSize":  11598,
+                        "baseSha":  null,
+                        "curSha":  "CAA163CE2386B81B7CD5F3D719DF9B644B351DF0662EA7D9D2E516C79FF12BAF",
+                        "baseLw":  "2026-12-02 18:05:15.443",
+                        "curLw":  "2026-12-02 18:05:15.443"
+                    },
+                    {
+                        "rel":  "2.6.3.0\\.stamp",
+                        "fields":  "sha256",
+                        "baseSize":  "7",
+                        "curSize":  7,
+                        "baseSha":  null,
+                        "curSha":  "2EDDCD839339DC0088531305E7F714AC67776C2A02BCF2D8B38723294DD93F76",
+                        "baseLw":  "2026-12-02 13:50:06.143",
+                        "curLw":  "2026-12-02 13:50:06.143"
+                    },
+                    {
+                        "rel":  "2.6.3.0\\tool.ico",
+                        "fields":  "sha256",
+                        "baseSize":  "41086",
+                        "curSize":  41086,
+                        "baseSha":  null,
+                        "curSha":  "D4515E4E93BC1791D982E164378544CBB03769B15BE2FFDECCDD30ACD8231CF9",
+                        "baseLw":  "2026-12-02 13:50:06.139",
+                        "curLw":  "2026-12-02 13:50:06.139"
+                    },
+                    {
+                        "rel":  "2.6.3.0\\lib\\ClashApi.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "8985",
+                        "curSize":  8985,
+                        "baseSha":  null,
+                        "curSha":  "575B9EBE5ABB50467783E18F5195E327BBA373D8027E4B2CAFBFA0B231FABB95",
+                        "baseLw":  "2026-12-02 13:50:06.131",
+                        "curLw":  "2026-12-02 13:50:06.131"
+                    },
+                    {
+                        "rel":  "2.6.3.0\\lib\\Config.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "20425",
+                        "curSize":  20425,
+                        "baseSha":  null,
+                        "curSha":  "5D047948A1AE727BB2725F1B52551669DC3399A37E5A4EB113EA7AFC8D27E592",
+                        "baseLw":  "2026-12-02 13:50:06.132",
+                        "curLw":  "2026-12-02 13:50:06.132"
+                    },
+                    {
+                        "rel":  "2.6.3.0\\lib\\Core.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "38400",
+                        "curSize":  38400,
+                        "baseSha":  null,
+                        "curSha":  "496A0B5315B035BE75FBB48011C92D8C69C49495669010B3A27716A1FB8BB516",
+                        "baseLw":  "2026-12-02 13:50:06.129",
+                        "curLw":  "2026-12-02 13:50:06.129"
+                    },
+                    {
+                        "rel":  "2.6.3.0\\lib\\Executor.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "15415",
+                        "curSize":  15415,
+                        "baseSha":  null,
+                        "curSha":  "954D6DC5792B8CD51E9624BFA7F8487441FE5A3E1D2C62993A5D6C7F42F10894",
+                        "baseLw":  "2026-12-02 13:50:06.137",
+                        "curLw":  "2026-12-02 13:50:06.137"
+                    },
+                    {
+                        "rel":  "2.6.3.0\\lib\\Guard.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "30529",
+                        "curSize":  30529,
+                        "baseSha":  null,
+                        "curSha":  "41037A58BF253CCDCC527A328DF85CBEF88DCAF15B866E7F3929D95196AC6E6B",
+                        "baseLw":  "2026-12-02 13:50:06.132",
+                        "curLw":  "2026-12-02 13:50:06.132"
+                    },
+                    {
+                        "rel":  "2.6.3.0\\lib\\Journal.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "9012",
+                        "curSize":  9012,
+                        "baseSha":  null,
+                        "curSha":  "DE583BF595F53CBC9CF269F96F03FD2CE934AF3E65F50327E12599609DB43D62",
+                        "baseLw":  "2026-12-02 13:50:06.136",
+                        "curLw":  "2026-12-02 13:50:06.136"
+                    },
+                    {
+                        "rel":  "2.6.3.0\\lib\\Lock.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "4483",
+                        "curSize":  4483,
+                        "baseSha":  null,
+                        "curSha":  "A1FE5D2D246C7BC3105499A32578DA2EAA3BCC382C4DD2BAC0C27930364E512B",
+                        "baseLw":  "2026-12-02 13:50:06.135",
+                        "curLw":  "2026-12-02 13:50:06.135"
+                    },
+                    {
+                        "rel":  "2.6.3.0\\lib\\Recovery.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "15927",
+                        "curSize":  15927,
+                        "baseSha":  null,
+                        "curSha":  "AE1E8F24EFC6F0CF4C403BDA7542C911E2E39981423DAF2F0B175E8C077DE952",
+                        "baseLw":  "2026-12-02 13:50:06.138",
+                        "curLw":  "2026-12-02 13:50:06.138"
+                    },
+                    {
+                        "rel":  "2.6.3.0\\lib\\Selector.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "39538",
+                        "curSize":  39538,
+                        "baseSha":  null,
+                        "curSha":  "CAEFE9930E74978CCD2C6CB21FDD5F285197D8CC36DDB628CD4F8CA53CCC3367",
+                        "baseLw":  "2026-12-02 13:50:06.133",
+                        "curLw":  "2026-12-02 13:50:06.133"
+                    },
+                    {
+                        "rel":  "2.6.3.0\\lib\\Spec.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "23133",
+                        "curSize":  23133,
+                        "baseSha":  null,
+                        "curSha":  "207448A185D3B2810AF3BFAA6906BEE3E08E68CECCA84B864187778BE146A6F8",
+                        "baseLw":  "2026-12-02 13:50:06.134",
+                        "curLw":  "2026-12-02 13:50:06.134"
+                    },
+                    {
+                        "rel":  "2.6.3.0\\lib\\SpeedMeter.ps1",
+                        "fields":  "sha256",
+                        "baseSize":  "11598",
+                        "curSize":  11598,
+                        "baseSha":  null,
+                        "curSha":  "CAA163CE2386B81B7CD5F3D719DF9B644B351DF0662EA7D9D2E516C79FF12BAF",
+                        "baseLw":  "2026-12-02 13:50:06.138",
+                        "curLw":  "2026-12-02 13:50:06.138"
+                    },
+                    {
+                        "rel":  "2.6.4.0\\.stamp",
+                        "fields":  "sha256",
+                        "baseSize":  "7",
+                        "curSize":  7,
+                        "baseSha":  null,
+                        "curSha":  "749B47D72555160E0B4F69C5A510B48AEA9B65246D3132060A7B940F134772E2",
+                        "baseLw":  "2026-12-02 14:17:05.985",
+                        "curLw":  "2026-12-02 14:17:05.985"
+                    },
+                    {
+                        "rel":  "2.6.4.0\\tool.ico",
+                        "fields":  "sha256",
+                        "baseSize":  "41086",
+                        "curSize":  41086,
+                        "baseSha":  null,
+                        "curSha":  "D4515E4E93BC1791D982E164378544CBB03769B15BE2FFDECCDD30ACD8231CF9",
+                        "baseLw":  "2026-12-02 14:17:05.982",
+                        "curLw":  "2026-12-02 14:17:05.982"
+                    },
+                    {
+                        "rel":  "2.6.4.0\\lib\\ClashApi.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "8985",
+                        "curSize":  8985,
+                        "baseSha":  null,
+                        "curSha":  "575B9EBE5ABB50467783E18F5195E327BBA373D8027E4B2CAFBFA0B231FABB95",
+                        "baseLw":  "2026-12-02 14:17:05.969",
+                        "curLw":  "2026-12-02 14:17:05.969"
+                    },
+                    {
+                        "rel":  "2.6.4.0\\lib\\Config.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "20425",
+                        "curSize":  20425,
+                        "baseSha":  null,
+                        "curSha":  "5D047948A1AE727BB2725F1B52551669DC3399A37E5A4EB113EA7AFC8D27E592",
+                        "baseLw":  "2026-12-02 14:17:05.970",
+                        "curLw":  "2026-12-02 14:17:05.970"
+                    },
+                    {
+                        "rel":  "2.6.4.0\\lib\\Core.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "38400",
+                        "curSize":  38400,
+                        "baseSha":  null,
+                        "curSha":  "496A0B5315B035BE75FBB48011C92D8C69C49495669010B3A27716A1FB8BB516",
+                        "baseLw":  "2026-12-02 14:17:05.966",
+                        "curLw":  "2026-12-02 14:17:05.966"
+                    },
+                    {
+                        "rel":  "2.6.4.0\\lib\\Executor.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "15415",
+                        "curSize":  15415,
+                        "baseSha":  null,
+                        "curSha":  "954D6DC5792B8CD51E9624BFA7F8487441FE5A3E1D2C62993A5D6C7F42F10894",
+                        "baseLw":  "2026-12-02 14:17:05.979",
+                        "curLw":  "2026-12-02 14:17:05.979"
+                    },
+                    {
+                        "rel":  "2.6.4.0\\lib\\Guard.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "30529",
+                        "curSize":  30529,
+                        "baseSha":  null,
+                        "curSha":  "41037A58BF253CCDCC527A328DF85CBEF88DCAF15B866E7F3929D95196AC6E6B",
+                        "baseLw":  "2026-12-02 14:17:05.971",
+                        "curLw":  "2026-12-02 14:17:05.971"
+                    },
+                    {
+                        "rel":  "2.6.4.0\\lib\\Journal.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "9012",
+                        "curSize":  9012,
+                        "baseSha":  null,
+                        "curSha":  "DE583BF595F53CBC9CF269F96F03FD2CE934AF3E65F50327E12599609DB43D62",
+                        "baseLw":  "2026-12-02 14:17:05.976",
+                        "curLw":  "2026-12-02 14:17:05.976"
+                    },
+                    {
+                        "rel":  "2.6.4.0\\lib\\Lock.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "4483",
+                        "curSize":  4483,
+                        "baseSha":  null,
+                        "curSha":  "A1FE5D2D246C7BC3105499A32578DA2EAA3BCC382C4DD2BAC0C27930364E512B",
+                        "baseLw":  "2026-12-02 14:17:05.975",
+                        "curLw":  "2026-12-02 14:17:05.975"
+                    },
+                    {
+                        "rel":  "2.6.4.0\\lib\\Recovery.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "15927",
+                        "curSize":  15927,
+                        "baseSha":  null,
+                        "curSha":  "AE1E8F24EFC6F0CF4C403BDA7542C911E2E39981423DAF2F0B175E8C077DE952",
+                        "baseLw":  "2026-12-02 14:17:05.979",
+                        "curLw":  "2026-12-02 14:17:05.979"
+                    },
+                    {
+                        "rel":  "2.6.4.0\\lib\\Selector.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "39538",
+                        "curSize":  39538,
+                        "baseSha":  null,
+                        "curSha":  "CAEFE9930E74978CCD2C6CB21FDD5F285197D8CC36DDB628CD4F8CA53CCC3367",
+                        "baseLw":  "2026-12-02 14:17:05.973",
+                        "curLw":  "2026-12-02 14:17:05.973"
+                    },
+                    {
+                        "rel":  "2.6.4.0\\lib\\Spec.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "23133",
+                        "curSize":  23133,
+                        "baseSha":  null,
+                        "curSha":  "207448A185D3B2810AF3BFAA6906BEE3E08E68CECCA84B864187778BE146A6F8",
+                        "baseLw":  "2026-12-02 14:17:05.974",
+                        "curLw":  "2026-12-02 14:17:05.974"
+                    },
+                    {
+                        "rel":  "2.6.4.0\\lib\\SpeedMeter.ps1",
+                        "fields":  "sha256",
+                        "baseSize":  "11598",
+                        "curSize":  11598,
+                        "baseSha":  null,
+                        "curSha":  "CAA163CE2386B81B7CD5F3D719DF9B644B351DF0662EA7D9D2E516C79FF12BAF",
+                        "baseLw":  "2026-12-02 14:17:05.981",
+                        "curLw":  "2026-12-02 14:17:05.981"
+                    },
+                    {
+                        "rel":  "2.6.5.0\\.stamp",
+                        "fields":  "sha256",
+                        "baseSize":  "7",
+                        "curSize":  7,
+                        "baseSha":  null,
+                        "curSha":  "C8CD8CDD42A28F68121EC5B32133A4FF39A266B5340F6D1E9BEE7C94C71AFA00",
+                        "baseLw":  "2026-12-02 14:33:17.668",
+                        "curLw":  "2026-12-02 14:33:17.668"
+                    },
+                    {
+                        "rel":  "2.6.5.0\\tool.ico",
+                        "fields":  "sha256",
+                        "baseSize":  "41086",
+                        "curSize":  41086,
+                        "baseSha":  null,
+                        "curSha":  "D4515E4E93BC1791D982E164378544CBB03769B15BE2FFDECCDD30ACD8231CF9",
+                        "baseLw":  "2026-12-02 14:33:17.665",
+                        "curLw":  "2026-12-02 14:33:17.665"
+                    },
+                    {
+                        "rel":  "2.6.5.0\\lib\\ClashApi.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "9398",
+                        "curSize":  9398,
+                        "baseSha":  null,
+                        "curSha":  "653654D6DCBC78F7EBDCD8D8AB1BA0CD50870939893BD4F0E36133195E265D8E",
+                        "baseLw":  "2026-12-02 14:33:17.656",
+                        "curLw":  "2026-12-02 14:33:17.656"
+                    },
+                    {
+                        "rel":  "2.6.5.0\\lib\\Config.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "20425",
+                        "curSize":  20425,
+                        "baseSha":  null,
+                        "curSha":  "5D047948A1AE727BB2725F1B52551669DC3399A37E5A4EB113EA7AFC8D27E592",
+                        "baseLw":  "2026-12-02 14:33:17.657",
+                        "curLw":  "2026-12-02 14:33:17.657"
+                    },
+                    {
+                        "rel":  "2.6.5.0\\lib\\Core.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "38400",
+                        "curSize":  38400,
+                        "baseSha":  null,
+                        "curSha":  "496A0B5315B035BE75FBB48011C92D8C69C49495669010B3A27716A1FB8BB516",
+                        "baseLw":  "2026-12-02 14:33:17.654",
+                        "curLw":  "2026-12-02 14:33:17.654"
+                    },
+                    {
+                        "rel":  "2.6.5.0\\lib\\Executor.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "15415",
+                        "curSize":  15415,
+                        "baseSha":  null,
+                        "curSha":  "954D6DC5792B8CD51E9624BFA7F8487441FE5A3E1D2C62993A5D6C7F42F10894",
+                        "baseLw":  "2026-12-02 14:33:17.662",
+                        "curLw":  "2026-12-02 14:33:17.662"
+                    },
+                    {
+                        "rel":  "2.6.5.0\\lib\\Guard.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "30529",
+                        "curSize":  30529,
+                        "baseSha":  null,
+                        "curSha":  "41037A58BF253CCDCC527A328DF85CBEF88DCAF15B866E7F3929D95196AC6E6B",
+                        "baseLw":  "2026-12-02 14:33:17.658",
+                        "curLw":  "2026-12-02 14:33:17.658"
+                    },
+                    {
+                        "rel":  "2.6.5.0\\lib\\Journal.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "9012",
+                        "curSize":  9012,
+                        "baseSha":  null,
+                        "curSha":  "DE583BF595F53CBC9CF269F96F03FD2CE934AF3E65F50327E12599609DB43D62",
+                        "baseLw":  "2026-12-02 14:33:17.662",
+                        "curLw":  "2026-12-02 14:33:17.662"
+                    },
+                    {
+                        "rel":  "2.6.5.0\\lib\\Lock.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "4483",
+                        "curSize":  4483,
+                        "baseSha":  null,
+                        "curSha":  "A1FE5D2D246C7BC3105499A32578DA2EAA3BCC382C4DD2BAC0C27930364E512B",
+                        "baseLw":  "2026-12-02 14:33:17.661",
+                        "curLw":  "2026-12-02 14:33:17.661"
+                    },
+                    {
+                        "rel":  "2.6.5.0\\lib\\Recovery.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "15927",
+                        "curSize":  15927,
+                        "baseSha":  null,
+                        "curSha":  "AE1E8F24EFC6F0CF4C403BDA7542C911E2E39981423DAF2F0B175E8C077DE952",
+                        "baseLw":  "2026-12-02 14:33:17.663",
+                        "curLw":  "2026-12-02 14:33:17.663"
+                    },
+                    {
+                        "rel":  "2.6.5.0\\lib\\Selector.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "42976",
+                        "curSize":  42976,
+                        "baseSha":  null,
+                        "curSha":  "EF305FEB743F9DF0E259A75B2CBF6981009918842C470E6B053B2C5A1E74AAF7",
+                        "baseLw":  "2026-12-02 14:33:17.659",
+                        "curLw":  "2026-12-02 14:33:17.659"
+                    },
+                    {
+                        "rel":  "2.6.5.0\\lib\\Spec.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "23133",
+                        "curSize":  23133,
+                        "baseSha":  null,
+                        "curSha":  "207448A185D3B2810AF3BFAA6906BEE3E08E68CECCA84B864187778BE146A6F8",
+                        "baseLw":  "2026-12-02 14:33:17.660",
+                        "curLw":  "2026-12-02 14:33:17.660"
+                    },
+                    {
+                        "rel":  "2.6.5.0\\lib\\SpeedMeter.ps1",
+                        "fields":  "sha256",
+                        "baseSize":  "11598",
+                        "curSize":  11598,
+                        "baseSha":  null,
+                        "curSha":  "CAA163CE2386B81B7CD5F3D719DF9B644B351DF0662EA7D9D2E516C79FF12BAF",
+                        "baseLw":  "2026-12-02 14:33:17.664",
+                        "curLw":  "2026-12-02 14:33:17.664"
+                    },
+                    {
+                        "rel":  "2.6.6.0\\.stamp",
+                        "fields":  "sha256",
+                        "baseSize":  "7",
+                        "curSize":  7,
+                        "baseSha":  null,
+                        "curSha":  "863D77DE04BC55CF688113A5348D6239A9D0C3BE020BC7FEA47DAD9A3D062B18",
+                        "baseLw":  "2026-12-02 15:15:36.926",
+                        "curLw":  "2026-12-02 15:15:36.926"
+                    },
+                    {
+                        "rel":  "2.6.6.0\\tool.ico",
+                        "fields":  "sha256",
+                        "baseSize":  "41086",
+                        "curSize":  41086,
+                        "baseSha":  null,
+                        "curSha":  "D4515E4E93BC1791D982E164378544CBB03769B15BE2FFDECCDD30ACD8231CF9",
+                        "baseLw":  "2026-12-02 15:15:36.922",
+                        "curLw":  "2026-12-02 15:15:36.922"
+                    },
+                    {
+                        "rel":  "2.6.6.0\\lib\\ClashApi.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "9398",
+                        "curSize":  9398,
+                        "baseSha":  null,
+                        "curSha":  "653654D6DCBC78F7EBDCD8D8AB1BA0CD50870939893BD4F0E36133195E265D8E",
+                        "baseLw":  "2026-12-02 15:15:36.915",
+                        "curLw":  "2026-12-02 15:15:36.915"
+                    },
+                    {
+                        "rel":  "2.6.6.0\\lib\\Config.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "20425",
+                        "curSize":  20425,
+                        "baseSha":  null,
+                        "curSha":  "5D047948A1AE727BB2725F1B52551669DC3399A37E5A4EB113EA7AFC8D27E592",
+                        "baseLw":  "2026-12-02 15:15:36.915",
+                        "curLw":  "2026-12-02 15:15:36.915"
+                    },
+                    {
+                        "rel":  "2.6.6.0\\lib\\Core.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "38400",
+                        "curSize":  38400,
+                        "baseSha":  null,
+                        "curSha":  "496A0B5315B035BE75FBB48011C92D8C69C49495669010B3A27716A1FB8BB516",
+                        "baseLw":  "2026-12-02 15:15:36.912",
+                        "curLw":  "2026-12-02 15:15:36.912"
+                    },
+                    {
+                        "rel":  "2.6.6.0\\lib\\Executor.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "15415",
+                        "curSize":  15415,
+                        "baseSha":  null,
+                        "curSha":  "954D6DC5792B8CD51E9624BFA7F8487441FE5A3E1D2C62993A5D6C7F42F10894",
+                        "baseLw":  "2026-12-02 15:15:36.920",
+                        "curLw":  "2026-12-02 15:15:36.920"
+                    },
+                    {
+                        "rel":  "2.6.6.0\\lib\\Guard.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "30529",
+                        "curSize":  30529,
+                        "baseSha":  null,
+                        "curSha":  "41037A58BF253CCDCC527A328DF85CBEF88DCAF15B866E7F3929D95196AC6E6B",
+                        "baseLw":  "2026-12-02 15:15:36.916",
+                        "curLw":  "2026-12-02 15:15:36.916"
+                    },
+                    {
+                        "rel":  "2.6.6.0\\lib\\Journal.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "9012",
+                        "curSize":  9012,
+                        "baseSha":  null,
+                        "curSha":  "DE583BF595F53CBC9CF269F96F03FD2CE934AF3E65F50327E12599609DB43D62",
+                        "baseLw":  "2026-12-02 15:15:36.919",
+                        "curLw":  "2026-12-02 15:15:36.919"
+                    },
+                    {
+                        "rel":  "2.6.6.0\\lib\\Lock.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "4483",
+                        "curSize":  4483,
+                        "baseSha":  null,
+                        "curSha":  "A1FE5D2D246C7BC3105499A32578DA2EAA3BCC382C4DD2BAC0C27930364E512B",
+                        "baseLw":  "2026-12-02 15:15:36.919",
+                        "curLw":  "2026-12-02 15:15:36.919"
+                    },
+                    {
+                        "rel":  "2.6.6.0\\lib\\Recovery.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "15927",
+                        "curSize":  15927,
+                        "baseSha":  null,
+                        "curSha":  "AE1E8F24EFC6F0CF4C403BDA7542C911E2E39981423DAF2F0B175E8C077DE952",
+                        "baseLw":  "2026-12-02 15:15:36.920",
+                        "curLw":  "2026-12-02 15:15:36.920"
+                    },
+                    {
+                        "rel":  "2.6.6.0\\lib\\Selector.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "42976",
+                        "curSize":  42976,
+                        "baseSha":  null,
+                        "curSha":  "EF305FEB743F9DF0E259A75B2CBF6981009918842C470E6B053B2C5A1E74AAF7",
+                        "baseLw":  "2026-12-02 15:15:36.917",
+                        "curLw":  "2026-12-02 15:15:36.917"
+                    },
+                    {
+                        "rel":  "2.6.6.0\\lib\\Spec.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "23133",
+                        "curSize":  23133,
+                        "baseSha":  null,
+                        "curSha":  "207448A185D3B2810AF3BFAA6906BEE3E08E68CECCA84B864187778BE146A6F8",
+                        "baseLw":  "2026-12-02 15:15:36.918",
+                        "curLw":  "2026-12-02 15:15:36.918"
+                    },
+                    {
+                        "rel":  "2.6.6.0\\lib\\SpeedMeter.ps1",
+                        "fields":  "sha256",
+                        "baseSize":  "11598",
+                        "curSize":  11598,
+                        "baseSha":  null,
+                        "curSha":  "CAA163CE2386B81B7CD5F3D719DF9B644B351DF0662EA7D9D2E516C79FF12BAF",
+                        "baseLw":  "2026-12-02 15:15:36.921",
+                        "curLw":  "2026-12-02 15:15:36.921"
+                    },
+                    {
+                        "rel":  "2.6.7.0\\.stamp",
+                        "fields":  "sha256",
+                        "baseSize":  "7",
+                        "curSize":  7,
+                        "baseSha":  null,
+                        "curSha":  "445BDE40C66A9D84C014D38B6FCD7E42FC87E420F40CD4319B96BE0D4AF7260A",
+                        "baseLw":  "2026-12-02 15:40:04.167",
+                        "curLw":  "2026-12-02 15:40:04.167"
+                    },
+                    {
+                        "rel":  "2.6.7.0\\tool.ico",
+                        "fields":  "sha256",
+                        "baseSize":  "41086",
+                        "curSize":  41086,
+                        "baseSha":  null,
+                        "curSha":  "D4515E4E93BC1791D982E164378544CBB03769B15BE2FFDECCDD30ACD8231CF9",
+                        "baseLw":  "2026-12-02 15:40:04.163",
+                        "curLw":  "2026-12-02 15:40:04.163"
+                    },
+                    {
+                        "rel":  "2.6.7.0\\lib\\ClashApi.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "9398",
+                        "curSize":  9398,
+                        "baseSha":  null,
+                        "curSha":  "653654D6DCBC78F7EBDCD8D8AB1BA0CD50870939893BD4F0E36133195E265D8E",
+                        "baseLw":  "2026-12-02 15:40:04.153",
+                        "curLw":  "2026-12-02 15:40:04.153"
+                    },
+                    {
+                        "rel":  "2.6.7.0\\lib\\Config.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "20425",
+                        "curSize":  20425,
+                        "baseSha":  null,
+                        "curSha":  "5D047948A1AE727BB2725F1B52551669DC3399A37E5A4EB113EA7AFC8D27E592",
+                        "baseLw":  "2026-12-02 15:40:04.153",
+                        "curLw":  "2026-12-02 15:40:04.153"
+                    },
+                    {
+                        "rel":  "2.6.7.0\\lib\\Core.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "38400",
+                        "curSize":  38400,
+                        "baseSha":  null,
+                        "curSha":  "496A0B5315B035BE75FBB48011C92D8C69C49495669010B3A27716A1FB8BB516",
+                        "baseLw":  "2026-12-02 15:40:04.150",
+                        "curLw":  "2026-12-02 15:40:04.150"
+                    },
+                    {
+                        "rel":  "2.6.7.0\\lib\\Executor.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "15415",
+                        "curSize":  15415,
+                        "baseSha":  null,
+                        "curSha":  "954D6DC5792B8CD51E9624BFA7F8487441FE5A3E1D2C62993A5D6C7F42F10894",
+                        "baseLw":  "2026-12-02 15:40:04.160",
+                        "curLw":  "2026-12-02 15:40:04.160"
+                    },
+                    {
+                        "rel":  "2.6.7.0\\lib\\Guard.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "30529",
+                        "curSize":  30529,
+                        "baseSha":  null,
+                        "curSha":  "41037A58BF253CCDCC527A328DF85CBEF88DCAF15B866E7F3929D95196AC6E6B",
+                        "baseLw":  "2026-12-02 15:40:04.155",
+                        "curLw":  "2026-12-02 15:40:04.155"
+                    },
+                    {
+                        "rel":  "2.6.7.0\\lib\\Journal.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "9012",
+                        "curSize":  9012,
+                        "baseSha":  null,
+                        "curSha":  "DE583BF595F53CBC9CF269F96F03FD2CE934AF3E65F50327E12599609DB43D62",
+                        "baseLw":  "2026-12-02 15:40:04.159",
+                        "curLw":  "2026-12-02 15:40:04.159"
+                    },
+                    {
+                        "rel":  "2.6.7.0\\lib\\Lock.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "4483",
+                        "curSize":  4483,
+                        "baseSha":  null,
+                        "curSha":  "A1FE5D2D246C7BC3105499A32578DA2EAA3BCC382C4DD2BAC0C27930364E512B",
+                        "baseLw":  "2026-12-02 15:40:04.158",
+                        "curLw":  "2026-12-02 15:40:04.158"
+                    },
+                    {
+                        "rel":  "2.6.7.0\\lib\\Recovery.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "15927",
+                        "curSize":  15927,
+                        "baseSha":  null,
+                        "curSha":  "AE1E8F24EFC6F0CF4C403BDA7542C911E2E39981423DAF2F0B175E8C077DE952",
+                        "baseLw":  "2026-12-02 15:40:04.160",
+                        "curLw":  "2026-12-02 15:40:04.160"
+                    },
+                    {
+                        "rel":  "2.6.7.0\\lib\\Selector.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "44081",
+                        "curSize":  44081,
+                        "baseSha":  null,
+                        "curSha":  "01DE48AA9BFCBB835922AFB17E03EF2CB91EBE884B446CD235FDBD2EE091A848",
+                        "baseLw":  "2026-12-02 15:40:04.156",
+                        "curLw":  "2026-12-02 15:40:04.156"
+                    },
+                    {
+                        "rel":  "2.6.7.0\\lib\\Spec.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "23133",
+                        "curSize":  23133,
+                        "baseSha":  null,
+                        "curSha":  "207448A185D3B2810AF3BFAA6906BEE3E08E68CECCA84B864187778BE146A6F8",
+                        "baseLw":  "2026-12-02 15:40:04.157",
+                        "curLw":  "2026-12-02 15:40:04.157"
+                    },
+                    {
+                        "rel":  "2.6.7.0\\lib\\SpeedMeter.ps1",
+                        "fields":  "sha256",
+                        "baseSize":  "11598",
+                        "curSize":  11598,
+                        "baseSha":  null,
+                        "curSha":  "CAA163CE2386B81B7CD5F3D719DF9B644B351DF0662EA7D9D2E516C79FF12BAF",
+                        "baseLw":  "2026-12-02 15:40:04.162",
+                        "curLw":  "2026-12-02 15:40:04.162"
+                    },
+                    {
+                        "rel":  "2.6.8.0\\.stamp",
+                        "fields":  "sha256",
+                        "baseSize":  "7",
+                        "curSize":  7,
+                        "baseSha":  null,
+                        "curSha":  "5B2D6C9145E37878A05EA4BE28C859AC3FA175735EF12F178C475FFD51CAF215",
+                        "baseLw":  "2026-12-02 16:00:07.021",
+                        "curLw":  "2026-12-02 16:00:07.021"
+                    },
+                    {
+                        "rel":  "2.6.8.0\\tool.ico",
+                        "fields":  "sha256",
+                        "baseSize":  "41086",
+                        "curSize":  41086,
+                        "baseSha":  null,
+                        "curSha":  "D4515E4E93BC1791D982E164378544CBB03769B15BE2FFDECCDD30ACD8231CF9",
+                        "baseLw":  "2026-12-02 16:00:07.017",
+                        "curLw":  "2026-12-02 16:00:07.017"
+                    },
+                    {
+                        "rel":  "2.6.8.0\\lib\\ClashApi.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "9398",
+                        "curSize":  9398,
+                        "baseSha":  null,
+                        "curSha":  "653654D6DCBC78F7EBDCD8D8AB1BA0CD50870939893BD4F0E36133195E265D8E",
+                        "baseLw":  "2026-12-02 16:00:07.007",
+                        "curLw":  "2026-12-02 16:00:07.007"
+                    },
+                    {
+                        "rel":  "2.6.8.0\\lib\\Config.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "20425",
+                        "curSize":  20425,
+                        "baseSha":  null,
+                        "curSha":  "5D047948A1AE727BB2725F1B52551669DC3399A37E5A4EB113EA7AFC8D27E592",
+                        "baseLw":  "2026-12-02 16:00:07.008",
+                        "curLw":  "2026-12-02 16:00:07.008"
+                    },
+                    {
+                        "rel":  "2.6.8.0\\lib\\Core.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "38400",
+                        "curSize":  38400,
+                        "baseSha":  null,
+                        "curSha":  "496A0B5315B035BE75FBB48011C92D8C69C49495669010B3A27716A1FB8BB516",
+                        "baseLw":  "2026-12-02 16:00:07.003",
+                        "curLw":  "2026-12-02 16:00:07.003"
+                    },
+                    {
+                        "rel":  "2.6.8.0\\lib\\Executor.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "15415",
+                        "curSize":  15415,
+                        "baseSha":  null,
+                        "curSha":  "954D6DC5792B8CD51E9624BFA7F8487441FE5A3E1D2C62993A5D6C7F42F10894",
+                        "baseLw":  "2026-12-02 16:00:07.014",
+                        "curLw":  "2026-12-02 16:00:07.014"
+                    },
+                    {
+                        "rel":  "2.6.8.0\\lib\\Guard.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "30529",
+                        "curSize":  30529,
+                        "baseSha":  null,
+                        "curSha":  "41037A58BF253CCDCC527A328DF85CBEF88DCAF15B866E7F3929D95196AC6E6B",
+                        "baseLw":  "2026-12-02 16:00:07.009",
+                        "curLw":  "2026-12-02 16:00:07.009"
+                    },
+                    {
+                        "rel":  "2.6.8.0\\lib\\Journal.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "9012",
+                        "curSize":  9012,
+                        "baseSha":  null,
+                        "curSha":  "DE583BF595F53CBC9CF269F96F03FD2CE934AF3E65F50327E12599609DB43D62",
+                        "baseLw":  "2026-12-02 16:00:07.014",
+                        "curLw":  "2026-12-02 16:00:07.014"
+                    },
+                    {
+                        "rel":  "2.6.8.0\\lib\\Lock.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "4483",
+                        "curSize":  4483,
+                        "baseSha":  null,
+                        "curSha":  "A1FE5D2D246C7BC3105499A32578DA2EAA3BCC382C4DD2BAC0C27930364E512B",
+                        "baseLw":  "2026-12-02 16:00:07.013",
+                        "curLw":  "2026-12-02 16:00:07.013"
+                    },
+                    {
+                        "rel":  "2.6.8.0\\lib\\Recovery.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "15927",
+                        "curSize":  15927,
+                        "baseSha":  null,
+                        "curSha":  "AE1E8F24EFC6F0CF4C403BDA7542C911E2E39981423DAF2F0B175E8C077DE952",
+                        "baseLw":  "2026-12-02 16:00:07.016",
+                        "curLw":  "2026-12-02 16:00:07.016"
+                    },
+                    {
+                        "rel":  "2.6.8.0\\lib\\Selector.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "44158",
+                        "curSize":  44158,
+                        "baseSha":  null,
+                        "curSha":  "A6954DAFA871E721C6998DC3CAA3200815015D8D748AED5541A3C21BAA5C764C",
+                        "baseLw":  "2026-12-02 16:00:07.011",
+                        "curLw":  "2026-12-02 16:00:07.011"
+                    },
+                    {
+                        "rel":  "2.6.8.0\\lib\\Spec.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "23133",
+                        "curSize":  23133,
+                        "baseSha":  null,
+                        "curSha":  "207448A185D3B2810AF3BFAA6906BEE3E08E68CECCA84B864187778BE146A6F8",
+                        "baseLw":  "2026-12-02 16:00:07.011",
+                        "curLw":  "2026-12-02 16:00:07.011"
+                    },
+                    {
+                        "rel":  "2.6.8.0\\lib\\SpeedMeter.ps1",
+                        "fields":  "sha256",
+                        "baseSize":  "11598",
+                        "curSize":  11598,
+                        "baseSha":  null,
+                        "curSha":  "CAA163CE2386B81B7CD5F3D719DF9B644B351DF0662EA7D9D2E516C79FF12BAF",
+                        "baseLw":  "2026-12-02 16:00:07.017",
+                        "curLw":  "2026-12-02 16:00:07.017"
+                    },
+                    {
+                        "rel":  "2.6.9.0\\.stamp",
+                        "fields":  "sha256",
+                        "baseSize":  "7",
+                        "curSize":  7,
+                        "baseSha":  null,
+                        "curSha":  "B225B3047BCB91D85577219880794D9C6E6021E74639FD26F253E4BC0B240637",
+                        "baseLw":  "2026-12-02 16:26:22.141",
+                        "curLw":  "2026-12-02 16:26:22.141"
+                    },
+                    {
+                        "rel":  "2.6.9.0\\tool.ico",
+                        "fields":  "sha256",
+                        "baseSize":  "41086",
+                        "curSize":  41086,
+                        "baseSha":  null,
+                        "curSha":  "D4515E4E93BC1791D982E164378544CBB03769B15BE2FFDECCDD30ACD8231CF9",
+                        "baseLw":  "2026-12-02 16:26:22.137",
+                        "curLw":  "2026-12-02 16:26:22.137"
+                    },
+                    {
+                        "rel":  "2.6.9.0\\lib\\ClashApi.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "9398",
+                        "curSize":  9398,
+                        "baseSha":  null,
+                        "curSha":  "653654D6DCBC78F7EBDCD8D8AB1BA0CD50870939893BD4F0E36133195E265D8E",
+                        "baseLw":  "2026-12-02 16:26:22.129",
+                        "curLw":  "2026-12-02 16:26:22.129"
+                    },
+                    {
+                        "rel":  "2.6.9.0\\lib\\Config.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "20425",
+                        "curSize":  20425,
+                        "baseSha":  null,
+                        "curSha":  "5D047948A1AE727BB2725F1B52551669DC3399A37E5A4EB113EA7AFC8D27E592",
+                        "baseLw":  "2026-12-02 16:26:22.129",
+                        "curLw":  "2026-12-02 16:26:22.129"
+                    },
+                    {
+                        "rel":  "2.6.9.0\\lib\\Core.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "38400",
+                        "curSize":  38400,
+                        "baseSha":  null,
+                        "curSha":  "496A0B5315B035BE75FBB48011C92D8C69C49495669010B3A27716A1FB8BB516",
+                        "baseLw":  "2026-12-02 16:26:22.126",
+                        "curLw":  "2026-12-02 16:26:22.126"
+                    },
+                    {
+                        "rel":  "2.6.9.0\\lib\\Executor.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "15415",
+                        "curSize":  15415,
+                        "baseSha":  null,
+                        "curSha":  "954D6DC5792B8CD51E9624BFA7F8487441FE5A3E1D2C62993A5D6C7F42F10894",
+                        "baseLw":  "2026-12-02 16:26:22.135",
+                        "curLw":  "2026-12-02 16:26:22.135"
+                    },
+                    {
+                        "rel":  "2.6.9.0\\lib\\Guard.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "30529",
+                        "curSize":  30529,
+                        "baseSha":  null,
+                        "curSha":  "41037A58BF253CCDCC527A328DF85CBEF88DCAF15B866E7F3929D95196AC6E6B",
+                        "baseLw":  "2026-12-02 16:26:22.130",
+                        "curLw":  "2026-12-02 16:26:22.130"
+                    },
+                    {
+                        "rel":  "2.6.9.0\\lib\\Journal.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "9012",
+                        "curSize":  9012,
+                        "baseSha":  null,
+                        "curSha":  "DE583BF595F53CBC9CF269F96F03FD2CE934AF3E65F50327E12599609DB43D62",
+                        "baseLw":  "2026-12-02 16:26:22.134",
+                        "curLw":  "2026-12-02 16:26:22.134"
+                    },
+                    {
+                        "rel":  "2.6.9.0\\lib\\Lock.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "4483",
+                        "curSize":  4483,
+                        "baseSha":  null,
+                        "curSha":  "A1FE5D2D246C7BC3105499A32578DA2EAA3BCC382C4DD2BAC0C27930364E512B",
+                        "baseLw":  "2026-12-02 16:26:22.133",
+                        "curLw":  "2026-12-02 16:26:22.133"
+                    },
+                    {
+                        "rel":  "2.6.9.0\\lib\\Recovery.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "15927",
+                        "curSize":  15927,
+                        "baseSha":  null,
+                        "curSha":  "AE1E8F24EFC6F0CF4C403BDA7542C911E2E39981423DAF2F0B175E8C077DE952",
+                        "baseLw":  "2026-12-02 16:26:22.136",
+                        "curLw":  "2026-12-02 16:26:22.136"
+                    },
+                    {
+                        "rel":  "2.6.9.0\\lib\\Selector.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "44158",
+                        "curSize":  44158,
+                        "baseSha":  null,
+                        "curSha":  "A6954DAFA871E721C6998DC3CAA3200815015D8D748AED5541A3C21BAA5C764C",
+                        "baseLw":  "2026-12-02 16:26:22.131",
+                        "curLw":  "2026-12-02 16:26:22.131"
+                    },
+                    {
+                        "rel":  "2.6.9.0\\lib\\Spec.psm1",
+                        "fields":  "sha256",
+                        "baseSize":  "23133",
+                        "curSize":  23133,
+                        "baseSha":  null,
+                        "curSha":  "207448A185D3B2810AF3BFAA6906BEE3E08E68CECCA84B864187778BE146A6F8",
+                        "baseLw":  "2026-12-02 16:26:22.132",
+                        "curLw":  "2026-12-02 16:26:22.132"
+                    },
+                    {
+                        "rel":  "2.6.9.0\\lib\\SpeedMeter.ps1",
+                        "fields":  "sha256",
+                        "baseSize":  "11598",
+                        "curSize":  11598,
+                        "baseSha":  null,
+                        "curSha":  "CAA163CE2386B81B7CD5F3D719DF9B644B351DF0662EA7D9D2E516C79FF12BAF",
+                        "baseLw":  "2026-12-02 16:26:22.136",
+                        "curLw":  "2026-12-02 16:26:22.136"
+                    }
+                ],
+    "removed":  [
+
+                ],
+    "added":  [
+
+              ],
+    "verdict":  "DIFF"
+}

@@ -1,0 +1,50 @@
+{
+    "schema":  "clashautonode-build-record/1",
+    "startedAt":  "2026-12-07 15:06:50",
+    "finishedAt":  "2026-12-07 15:06:50",
+    "exitCode":  1,
+    "verdict":  "FAIL",
+    "host":  "VVENHONGFEI2",
+    "psVersion":  "5.1.19041.7291",
+    "psEdition":  "Desktop",
+    "sourceRoot":  "C:\\Users\\Administrator\\Desktop\\ClashAutoNode-Work\\14_exe_build_review\\stage\\release\\src",
+    "workRoot":  "C:\\Users\\Administrator\\Desktop\\ClashAutoNode-Work\\15_exe_build\\build_root",
+    "builderScript":  "C:\\Users\\Administrator\\Desktop\\ClashAutoNode-Work\\14_exe_build_review\\build_f04_stamped.ps1",
+    "expected":  {
+                     "publicVersion":  "2.6.11.0",
+                     "embeddedStamp":  "2.6.11.0-f04-5ae59e87",
+                     "ps2exeVersion":  "1.0.18"
+                 },
+    "tool":  null,
+    "inputs":  [
+
+               ],
+    "environment":  null,
+    "buildInvocation":  null,
+    "artifact":  null,
+    "checks":  [
+                   {
+                       "name":  "environment.psVersion",
+                       "status":  "PASS",
+                       "detail":  "5.1.19041.7291"
+                   },
+                   {
+                       "name":  "environment.pathGuard",
+                       "status":  "PASS",
+                       "detail":  "all paths outside production/runtime; ancestors and targets are not reparse points"
+                   },
+                   {
+                       "name":  "tool.ps2exe",
+                       "status":  "FAIL",
+                       "detail":  "The term \u0027Get-FileHash\u0027 is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again."
+                   }
+               ],
+    "failures":  [
+                     {
+                         "stage":  "tool",
+                         "message":  "The term \u0027Get-FileHash\u0027 is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.",
+                         "at":  "15:06:50"
+                     }
+                 ],
+    "recordDir":  "C:\\Users\\Administrator\\Desktop\\ClashAutoNode-Work\\15_exe_build\\records"
+}

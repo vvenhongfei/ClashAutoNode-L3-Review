@@ -1,0 +1,14 @@
+# Windows / Office 临时文件
+Thumbs.db
+ehthumbs.db
+desktop.ini
+~$*
+*.tmp
+*.bak.tmp
+
+# macOS
+.DS_Store
+
+# 本地编辑器
+.vscode/
+.idea/

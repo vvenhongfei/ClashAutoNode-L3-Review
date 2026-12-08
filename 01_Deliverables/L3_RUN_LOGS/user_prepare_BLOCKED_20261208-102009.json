@@ -1,0 +1,43 @@
+﻿{
+    "generatedAt":  "2026-12-08T10:20:09.1805646+08:00",
+    "script":  "stageA3_user_prepare.ps1",
+    "currentUser":  "Administrator",
+    "isAdmin":  true,
+    "userProfile":  "C:\\Users\\Administrator",
+    "localAppData":  "C:\\Users\\Administrator\\AppData\\Local",
+    "dataDir":  "",
+    "dataDirWritable":  false,
+    "runtimeExpected":  "",
+    "runtimeExistsBefore":  false,
+    "prodDataPath":  "C:\\Users\\Administrator\\AppData\\Local\\ClashAutoNode",
+    "prodRuntimePath":  "C:\\Users\\Administrator\\AppData\\Local\\ClashAutoNode\\runtime",
+    "prodDataWriteAccess":  "UNKNOWN",
+    "prodRuntimeWriteAccess":  "UNKNOWN",
+    "exePath":  "C:\\ProgramData\\ClashAutoNode-L3\\bin\\ClashAutoNode-v2.6.11.0.exe",
+    "exeExists":  false,
+    "exeSize":  0,
+    "exeSha256":  "",
+    "hashMatch":  false,
+    "runningClashProcesses":  [
+
+                              ],
+    "configPath":  "",
+    "configExists":  false,
+    "controller":  "",
+    "autoRun":  null,
+    "saveConfig":  null,
+    "guardEnabled":  null,
+    "observeOnly":  null,
+    "autoSwitchAutoFlags":  null,
+    "secretState":  "UNKNOWN",
+    "secretDpapiDecryptOk":  false,
+    "secretLength":  0,
+    "overridesApplied":  false,
+    "warnings":  [
+
+                 ],
+    "blockers":  [
+                     "Current user \u0027Administrator\u0027 is not \u0027ClashAutoNodeL3\u0027. You must switch user and log in as ClashAutoNodeL3.",
+                     "Isolated user must be standard (non-admin); do not run this in the Administrator session."
+                 ]
+}

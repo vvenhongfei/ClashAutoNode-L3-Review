@@ -1,0 +1,15 @@
+﻿ClashAutoNode-v2.6.11.0.exe 完整性校验
+======================================
+大小: 505856 字节
+SHA256: 292e42f058f0c3717d626ef2a898bd98861249caa2234e1f4a3e27a12608d219
+版本: 2.6.11.0
+内嵌构建戳: 2.6.11.0-f04-5ae59e87
+
+校验方法（任选其一）:
+1) PowerShell:
+   Get-FileHash .\ClashAutoNode-v2.6.11.0.exe -Algorithm SHA256
+2) CMD:
+   certutil -hashfile ClashAutoNode-v2.6.11.0.exe SHA256
+
+说明: 本文件为 ROUND12 冻结产物的只读副本，未重新编译、未修改。
+L3 受控运行使用的就是该副本（见 L3_VALIDATION_REPORT.md）。

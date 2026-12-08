@@ -1,0 +1,17 @@
+﻿{
+    "generatedAt":  "2026-12-08T10:17:03.3769623+08:00",
+    "userName":  "ClashAutoNodeL3",
+    "sid":  "S-1-5-21-3415356490-1637949066-1524939409-1008",
+    "enabled":  true,
+    "isAdminMember":  false,
+    "profilePath":  "C:\\Users\\ClashAutoNodeL3",
+    "profileGenerated":  false,
+    "programRoot":  "C:\\ProgramData\\ClashAutoNode-L3",
+    "binDir":  "C:\\ProgramData\\ClashAutoNode-L3\\bin",
+    "evidenceDir":  "C:\\ProgramData\\ClashAutoNode-L3\\evidence",
+    "l3UserEvidenceDir":  "C:\\ProgramData\\ClashAutoNode-L3\\evidence\\l3user",
+    "scriptsDir":  "C:\\ProgramData\\ClashAutoNode-L3\\scripts",
+    "prodUser":  "Administrator",
+    "prodProfile":  "C:\\Users\\Administrator",
+    "passwordStored":  false
+}
