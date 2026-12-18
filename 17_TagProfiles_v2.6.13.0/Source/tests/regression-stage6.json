@@ -1,0 +1,107 @@
+[
+  {
+    "Name": "Run-AutoPlanTests.ps1",
+    "Sec": 0.4,
+    "Summary": "SUMMARY: 22 PASS, 0 FAIL"
+  },
+  {
+    "Name": "Run-BandwidthPrefilterTests.ps1",
+    "Sec": 92.8,
+    "Summary": "RESULT fail=0"
+  },
+  {
+    "Name": "Run-CtxContractTests.ps1",
+    "Sec": 0.3,
+    "Summary": "参数契约：6 PASS / 0 FAIL"
+  },
+  {
+    "Name": "Run-ExecutorTests.ps1",
+    "Sec": 3.7,
+    "Summary": "TOTAL: PASS=20 FAIL=0 SKIP=0"
+  },
+  {
+    "Name": "Run-ExitGroupTests.ps1",
+    "Sec": 0.2,
+    "Summary": "RESULT fail=0"
+  },
+  {
+    "Name": "Run-GenerationTests.ps1",
+    "Sec": 0.4,
+    "Summary": "SUMMARY: 6 PASS, 0 FAIL"
+  },
+  {
+    "Name": "Run-GroupGateTests.ps1",
+    "Sec": 19.5,
+    "Summary": ""
+  },
+  {
+    "Name": "Run-GuardTests.ps1",
+    "Sec": 5.2,
+    "Summary": "SUMMARY: 11 PASS, 0 FAIL"
+  },
+  {
+    "Name": "Run-IdleGuardTests.ps1",
+    "Sec": 0.2,
+    "Summary": "RESULT fail=0"
+  },
+  {
+    "Name": "Run-JournalTests.ps1",
+    "Sec": 0.6,
+    "Summary": "TOTAL: PASS=6 FAIL=0 SKIP=0"
+  },
+  {
+    "Name": "Run-LockTests.ps1",
+    "Sec": 2.7,
+    "Summary": ""
+  },
+  {
+    "Name": "Run-NotifyTests.ps1",
+    "Sec": 0.3,
+    "Summary": "SUMMARY: 9 PASS, 0 FAIL"
+  },
+  {
+    "Name": "Run-OfflineTests.ps1",
+    "Sec": 69.0,
+    "Summary": "SUMMARY: 18 PASS, 0 FAIL, 4 SKIP"
+  },
+  {
+    "Name": "Run-PreSwitchTests.ps1",
+    "Sec": 4.8,
+    "Summary": "RESULT fail=0"
+  },
+  {
+    "Name": "Run-RecoveryTests.ps1",
+    "Sec": 4.2,
+    "Summary": "TOTAL: PASS=15 FAIL=0 SKIP=0"
+  },
+  {
+    "Name": "Run-RetestStampTests.ps1",
+    "Sec": 3.7,
+    "Summary": "RESULT fail=0"
+  },
+  {
+    "Name": "Run-RollingRetestTests.ps1",
+    "Sec": 5.0,
+    "Summary": "RESULT fail=0"
+  },
+  {
+    "Name": "Run-SelectorTests.ps1",
+    "Sec": 9.8,
+    "Summary": ""
+  },
+  {
+    "Name": "Run-SpecTests.ps1",
+    "Sec": 4.1,
+    "Summary": ""
+  },
+  {
+    "Name": "Run-SwitchStateTests.ps1",
+    "Sec": 2.7,
+    "Summary": "RESULT fail=0"
+  },
+  {
+    "Name": "Run-UsageV268Tests.ps1",
+    "Sec": 1.8,
+    "Summary": "RESULT fail=0"
+  }
+]

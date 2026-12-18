@@ -1,0 +1,102 @@
+[
+  {
+    "Name": "Run-AutoPlanTests.ps1",
+    "Sec": 0.3,
+    "Tail": "PASS | T25b failure marks degraded | SUMMARY: 22 PASS, 0 FAIL"
+  },
+  {
+    "Name": "Run-BandwidthPrefilterTests.ps1",
+    "Sec": 95.0,
+    "Tail": "RESULT fail=0"
+  },
+  {
+    "Name": "Run-CtxContractTests.ps1",
+    "Sec": 4.7,
+    "Tail": "参数契约：6 PASS / 0 FAIL"
+  },
+  {
+    "Name": "Run-ExecutorTests.ps1",
+    "Sec": 8.2,
+    "Tail": "PASS | S37 | INTENT 失败 -> 未写且非未知: puts=0 -> failed:JOURNAL_INTENT_FAILED | TOTAL: PASS=13 FAIL=0 SKIP=0"
+  },
+  {
+    "Name": "Run-ExitGroupTests.ps1",
+    "Sec": 3.6,
+    "Tail": "RESULT fail=0"
+  },
+  {
+    "Name": "Run-GenerationTests.ps1",
+    "Sec": 1.3,
+    "Tail": "SUMMARY: 6 PASS, 0 FAIL"
+  },
+  {
+    "Name": "Run-GroupGateTests.ps1",
+    "Sec": 13.5,
+    "Tail": ""
+  },
+  {
+    "Name": "Run-GuardTests.ps1",
+    "Sec": 5.2,
+    "Tail": "PASS | G10 持续触发不刷屏 | decisionEvents=1 last= fail=6 hold= cur=Node-A | SUMMARY: 11 PASS, 0 FAIL"
+  },
+  {
+    "Name": "Run-IdleGuardTests.ps1",
+    "Sec": 0.2,
+    "Tail": "RESULT fail=0"
+  },
+  {
+    "Name": "Run-JournalTests.ps1",
+    "Sec": 0.6,
+    "Tail": "PASS | S34b | RESULT 落盘失败 -> UNKNOWN_OUTCOME, applied=True, ok=False | TOTAL: PASS=6 FAIL=0 SKIP=0"
+  },
+  {
+    "Name": "Run-LockTests.ps1",
+    "Sec": 2.7,
+    "Tail": "锁测试：5 PASS / 0 FAIL"
+  },
+  {
+    "Name": "Run-NotifyTests.ps1",
+    "Sec": 0.3,
+    "Tail": "SUMMARY: 9 PASS, 0 FAIL"
+  },
+  {
+    "Name": "Run-OfflineTests.ps1",
+    "Sec": 65.9,
+    "Tail": "SKIP | T14 验收/回滚/Mock切换 | logic ok, REST part skipped (loopback); acc=True, chosen=Node-C, allFailRollback=True, mockPUT=True/current=Node-B | SUMMARY: 18 PASS, 0 FAIL, 4 SKIP"
+  },
+  {
+    "Name": "Run-RecoveryTests.ps1",
+    "Sec": 0.4,
+    "Tail": "TOTAL: PASS=15 FAIL=0 SKIP=0"
+  },
+  {
+    "Name": "Run-RetestStampTests.ps1",
+    "Sec": 0.4,
+    "Tail": "RESULT fail=0"
+  },
+  {
+    "Name": "Run-RollingRetestTests.ps1",
+    "Sec": 0.4,
+    "Tail": "PASS R31 park 明确失败 -> 不 park、不未知  (reason=failed:WRITE_FAILED) | RESULT fail=0"
+  },
+  {
+    "Name": "Run-SelectorTests.ps1",
+    "Sec": 0.6,
+    "Tail": "PASS S08  never=never_measured ok=ok dead=failing locked=locked | RESULT: 28 PASS, 0 FAIL"
+  },
+  {
+    "Name": "Run-SpecTests.ps1",
+    "Sec": 0.4,
+    "Tail": "Spec 单测：19 PASS / 0 FAIL / 共 19"
+  },
+  {
+    "Name": "Run-SwitchStateTests.ps1",
+    "Sec": 0.5,
+    "Tail": "RESULT fail=0"
+  },
+  {
+    "Name": "Run-UsageV268Tests.ps1",
+    "Sec": 0.2,
+    "Tail": "RESULT fail=0"
+  }
+]

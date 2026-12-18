@@ -1,0 +1,56 @@
+ClashAutoNode 源码包清单（v2.6.12.0 开发中 / 阶段 B 切前实测）
+生成时间: 2026-12-03 15:45:31 +08:00
+文件数: 48
+说明: 本包为阶段 B 提交核验用，不含 exe（未重建），不含 config/state/history/journal 运行数据。
+说明: 版本号仍为 2.6.11.0；Executor.psm1 零修改。
+说明: 包内 SHA256SUMS.txt 只列项目文件（不含自身）；本清单包含它的真实哈希与大小。
+
+SHA256                                                            SIZE      PATH
+3cfc177684252a715c37049b1edb89508ed03e54f7fd3f39b7863ac57351caf2  9392  build.ps1
+d8e9d625d63067f9a18845558315df718978e03971f860b8debe39a9a2273ee3  315470  ClashSpeedTest-v2.ps1
+6d2f572c3159a5c28d0e7085df952a346ae42b3205bcacacc78277356476d4a8  21733  docs\ClashAutoNode-设计说明-v2.6.11.md
+66a826f8f21869e0187339517cce19e11191b8c9b1fe8ee4747df906e3b2b89d  21455  docs\阶段A-滚动测速-交付说明.md
+d435a98ca1c1c8a57925732f25c25504bcc800c5c9c4a189273f9d8b3eb5013b  13237  docs\阶段B-切前实测-交付说明.md
+fe4a30b4ceb44b07117d4ff3db633297b925849aef41e5f0479f494e0e614bb3  20244  docs\阶段B-切前实测-设计方案.md
+0e6cdc65bd473ce1c7fa4be480c260f1127ecbb67ed1cb0fd84807e4657cda97  49997  docs\切换逻辑白皮书-v2.6.11.md
+a40971616ba1ab2004c976579dd05f60a7327f5e9bd737acf361eea4af63d319  14274  docs\审核意见回应-v2.6.11.md
+653654d6dcbc78f7ebdcd8d8ab1ba0cd50870939893bd4f0e36133195e265d8e  9398  lib\ClashApi.psm1
+c82f3024ad2409eb06e70b6f0d73b9bbc1ef25c0b1fef19ba68829bfc6ba9ae9  23076  lib\Config.psm1
+b79905b1cb6112a7fa0d31d935f016ded104b80362cac32fe7733317ced0b014  38516  lib\Core.psm1
+516dd8683c0ac549a37670031a9d33d0cc23527aa2aa2fa572af88039d1edd53  16532  lib\Executor.psm1
+41037a58bf253ccdcc527a328df85cbef88dcaf15b866e7f3929d95196ac6e6b  30529  lib\Guard.psm1
+de583bf595f53cbc9cf269f96f03fd2ce934af3e65f50327e12599609db43d62  9012  lib\Journal.psm1
+755384a3c832c951f318f0360373e46040b5e2cc0c1d9c2df17d9ca03023d2c1  5610  lib\Lock.psm1
+ae1e8f24efc6f0cf4c403bda7542c911e2e39981423daf2f0b175e8c077de952  15927  lib\Recovery.psm1
+d055680dff81d9a40ee52a5a60d14dee6cd4b731bb9aa59653132e961cfdaf0d  67851  lib\Selector.psm1
+207448a185d3b2810af3bfaa6906bee3e08e68cecca84b864187778be146a6f8  23133  lib\Spec.psm1
+caa163ce2386b81b7cd5f3d719df9b644b351df0662ea7d9d2e516c79ff12baf  11598  lib\SpeedMeter.ps1
+2a50088e933b4e33906c48ada3c244c2ec2dc537ff767d8ab5896e3578f5c25f  7046  PROJECT_SPEC.md
+3dfb514168f7ca5c5b8c11d003641eff4c1dbc8dbfdb3eef8129b5185d1532b9  10869  README.md
+b45a0fa1d0762e4df7b41a98d0af3340c9ac21e0d088fe6cf099b6689fb3fcde  4653  SHA256SUMS.txt
+1b429c7c4011dfcdc470ce70acb87906613beb11898513e42b522997f824d5ac  2677  tests\baseline-stage0.json
+c56532395b9608adc4e267f0d2110b542b30d7d0fab8cd1e07f838a091b01a38  10057  tests\Mock-Controller.psm1
+1ed59300d19ed3715cf44fc243a1c8b8c649c5381dea975f154e18ea8c26a90e  2152  tests\regression-stage6.json
+12bd11d8517774b973c01c5fbc6a3f704ec12b29070ebdf2cf6ec5a3a767165f  7497  tests\Run-AutoPlanTests.ps1
+d136c669cb6a640e273588e7bd39de981c5b3d130f0804ee9efaff96be0adf0b  6111  tests\Run-BandwidthPrefilterTests.ps1
+9626edcc408309dd19716ae7c821033bebb8037223bc31d516c49c8c86894d5f  6002  tests\Run-CtxContractTests.ps1
+f82065962488b55d098c2bb5de306881a1fccb7dcdeb887a037c233ad026d469  19468  tests\Run-ExecutorTests.ps1
+3f4061a890401ca7c65508722ee0cf80fb8aeb782d7a322c8bdb42bd950924f5  4523  tests\Run-ExitGroupTests.ps1
+c2e762873131de9e55fbe7a596aafb098a6ce9c1db208deb40990cfd70fed631  4674  tests\Run-GenerationTests.ps1
+0c5fa3e12c3461435d00ce5f9ed04aff6f6c2309cb39c70ad20dbc384a1d103b  4914  tests\Run-GroupGateTests.ps1
+5214205ef47fada1aed8b6fe7d42932a05b45c5d1bf416d435c41920f066146e  10663  tests\Run-GuardTests.ps1
+1728208eeae82994654a7a93f87a3e1b4a18ac2d0f8d0cdd0d5de7e61a1ad113  2333  tests\Run-IdleGuardTests.ps1
+d75328a95df71266bdeeac23ebdb43ff266e7471bb1b3aa23c46d8029f60d0c0  7610  tests\Run-JournalTests.ps1
+43d89df3db1eb766e33869737a0f83caed3085302846b0e7c9e8995fd4363cd2  6156  tests\Run-LockTests.ps1
+b956c2629af7c45e60775b1909ebf18fed1d41adfdb3ceb4ed3cdf81cad46152  4711  tests\Run-NotifyTests.ps1
+4df74237bc7ba7473a564ba9ce59eef00eb78291d168c27516d17136ed2f7523  21768  tests\Run-OfflineTests.ps1
+2f92a169e723d0e52f0a598a7614e6dd7351b008b3cd235299c8a7e802893941  10716  tests\Run-PreSwitchTests.ps1
+03b958283903e28c63759167507104fd878c5ec112f9c35d64b46986d4919d7d  6414  tests\Run-RecoveryTests.ps1
+0a4cc1b6dca882328ceb9703ac3eda21533cc819fe233ac3d6c387a840cbf0a0  2684  tests\Run-RetestStampTests.ps1
+87b205d68d4e82c5dc0a1df4228bc38599d9ec83500d8fd4ee4a1156dd579b5f  14259  tests\Run-RollingRetestTests.ps1
+264467490d03c729ab71fe31ec4212c7cce8a8fead5a8749985c76aaf7ab2ef6  18136  tests\Run-SelectorTests.ps1
+fca621e07c7b722ab6a62ee759270033264debf519044931324aa2ded5382b37  9939  tests\Run-SpecTests.ps1
+910b8dad932ad46382f45e54d3eaf83c195e6df50e55cc94b249819db4ced4a3  9468  tests\Run-SwitchStateTests.ps1
+060ba2cb504b8f3fb958f22496ca74c5b1b17c07b7734993c4db8a0d4cc923c1  3052  tests\Run-UsageV268Tests.ps1
+d4515e4e93bc1791d982e164378544cbb03769b15be2ffdeccdd30acd8231cf9  41086  tool.ico
+af03827260aab388fd8fbdf466898e39e64caaf997c500e64261eac4d26bc04c  33763  使用说明-v2.md
